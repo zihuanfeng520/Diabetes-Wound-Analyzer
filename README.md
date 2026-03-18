@@ -1,2 +1,2 @@
-# Diabetes-Wound-Analyzer
-Diabetes-Wound-Analyzer
+# iHealing-Future
+iHealing-Future
