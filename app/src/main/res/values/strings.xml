@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">「癒」見未來</string>
+    <string name="language">中文</string>
+    <string name="select_language">選擇語言</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+    <string name="back">返回</string>
+    <string name="btn_back">← 返回</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">確認</string>
+    <string name="delete">刪除</string>
+    <string name="save">保存</string>
+    <string name="create">創建</string>
+    <string name="close">關閉</string>
+    <string name="compare">比較</string>
+    <string name="use">使用</string>
+    <string name="retake">重拍</string>
+    <string name="continue_text">繼續</string>
+    <string name="view">查看</string>
+    <string name="guest">訪客</string>
+    <string name="version">版本 %s</string>
+    <string name="version_default">版本 1.0.0</string>
+    <string name="image_thumbnail">圖片縮略圖</string>
+    <string name="app_logo">應用標誌</string>
+
+    <string name="welcome_title">「癒」見未來</string> 
+    <string name="welcome_subtitle">專業分析 • 智慧追蹤 • 安心護理</string> 
+    <string name="welcome_message">歡迎使用「癒」見未來</string>
+    <string name="app_description">Waiting for write in</string>
+    <string name="login">登入</string>
+    <string name="register">註冊</string>
+    <string name="guest_login">訪客登入</string>
+    <string name="username">用戶名</string>
+    <string name="password">密碼</string>
+    <string name="email">電子郵件</string>
+    <string name="confirm_password">確認密碼</string>
+    <string name="forgot_password">忘記密碼？</string>
+    <string name="forgot_password_instruction">請輸入您註冊時使用的電子郵件地址，我們將發送重置密碼的說明。</string>
+    <string name="dialog_login_title">登入</string>
+    <string name="dialog_register_title">註冊</string>
+    <string name="dialog_forgot_password_title">忘記密碼</string>
+    <string name="dialog_positive_login">登入</string>
+    <string name="dialog_positive_register">註冊</string>
+    <string name="dialog_positive_submit">提交</string>
+    <string name="dialog_negative_cancel">取消</string>
+    <string name="toast_enter_username">請輸入用戶名</string>
+    <string name="toast_enter_password">請輸入密碼</string>
+    <string name="toast_enter_valid_email">請輸入有效的電子郵件</string>
+    <string name="toast_password_min_length">密碼至少需要6個字符</string>
+    <string name="toast_password_mismatch">兩次輸入的密碼不匹配</string>
+    <string name="toast_register_success">註冊成功，請登入</string>
+    <string name="toast_password_reset_sent">重置密碼郵件已發送至 %s</string>
+    <string name="toast_missing_permissions">缺少必要權限</string>
+
+    <string name="home_welcome">歡迎使用傷口管理系統</string>
+    <string name="home_camera">拍照識別</string>
+    <string name="home_history">歷史照片</string>
+    <string name="home_analysis">病患管理</string>
+    <string name="home_placeholder1">預留功能1</string>
+    <string name="home_placeholder2">預留功能2</string>
+    <string name="home_placeholder3">預留功能3</string>
+    <string name="home_reports">統計報告</string>
+    <string name="home_settings">設定</string>
+    <string name="home_placeholder_feature">預留功能%d</string>
+    <string name="home_scan_failed">掃描失敗或是空的條碼</string>
+    <string name="desc_camera">相機圖片</string>
+    <string name="desc_history">歷史紀錄圖片</string>
+    <string name="desc_wound_management">傷口管理圖片</string>
+    <string name="desc_placeholder">預留功能%d</string>
+
+    <string name="settings_title">系統設定</string>
+    <string name="settings_algo_params">📐 演算法參數</string>
+    <string name="settings_sticker_diameter">綠色參考貼紙直徑 (mm)</string>
+    <string name="settings_default_hint">預設: 12</string>
+    <string name="settings_sticker_warning">※ 修改此數值將影響傷口面積計算的準確度</string>
+    <string name="settings_display_ops">👁️ 顯示與操作</string>
+    <string name="settings_default_display">分析結果預設顯示</string>
+    <string name="settings_auto_save">自動儲存至相簿</string>
+    <string name="settings_auto_save_desc">拍攝後同步存入系統相簿 (Gallery)</string>
+
+    <string name="settings_low_end_mode">低配置模式 (Low-End Mode)</string>
+    <string name="settings_low_end_mode_desc">RAM 不高於 4G 建議開啟。將分批儲存圖片並限制 AI 效能，徹底解決閃退與發熱問題，但存檔會稍慢。</string>
+
+    <string name="settings_data_backup">💾 資料備份與匯出</string>
+    <string name="settings_export_desc">將資料匯出至下載目錄 (Download)</string>
+    <string name="settings_export_zip">完整備份 (ZIP)</string>
+    <string name="settings_export_csv">匯出數據報表 (Excel/CSV)</string>
+    <string name="settings_about">ℹ️ 關於</string>
+    <string name="settings_version_info">版本資訊</string>
+    <string name="settings_save_btn">儲存設定</string>
+    <string name="settings_language">🌐 系統語言</string>
+    <string name="settings_change_language">切換語言</string>
+    <string name="settings_enter_size">請輸入貼紙尺寸</string>
+    <string name="settings_invalid_size">請輸入合理的尺寸 (0-100mm)</string>
+    <string name="settings_saved">設定已儲存！</string>
+    <string name="settings_no_data_export">目前沒有任何病歷資料可匯出</string>
+    <string name="settings_export_csv_title">匯出數據報表</string>
+    <string name="settings_export_csv_message">即將彙整所有病患的歷史傷口數據，並匯出為 Excel 可讀取的 CSV 檔案。\n\n確定要繼續嗎？</string>
+    <string name="settings_exporting">正在整理數據，請稍候...</string>
+    <string name="settings_csv_headers">日期,病歷號(ID),部位,傷口面積(cm²)</string>
+    <string name="settings_export_file_error">無法建立輸出檔案</string>
+    <string name="settings_export_success">匯出成功！已儲存至 Download</string>
+    <string name="settings_export_complete_title">匯出完成</string>
+    <string name="settings_export_success_detail">檔案名稱: %1$s\n位置: Download 目錄\n\n您現在可以使用 Excel 開啟此檔案。</string>
+    <string name="settings_export_failed">匯出失敗: %s</string>
+    <string name="settings_export_zip_title">匯出資料 (ZIP)</string>
+    <string name="settings_export_zip_message">即將把所有病歷資料（含照片、報告、面積數據）打包成 ZIP 並儲存至下載目錄。\n\n確定要繼續嗎？</string>
+    <string name="settings_export_zipping">正在打包資料，請稍候...</string>
+    <string name="settings_backup_success">備份成功！已存至下載目錄</string>
+
+    <string name="settings_report_language">報表語言</string>
+    <string name="settings_about_system">關於系統</string>
+    <string name="settings_current_version">目前版本</string>
+    <string name="lang_sys_default">系統預設 (System Default)</string>
+    <string name="lang_zh">繁體中文 (Chinese)</string>
+    <string name="lang_en">English</string>
+
+    <string name="scan_barcode_prompt">請掃描病患 Barcode / QR Code</string>
+    <string name="barcode_camera_failed">相機啟動失敗: %s</string>
+    <string name="barcode_permission_denied">需要相機權限才能掃描 QR Code</string>
+
+    <string name="camera_starting">正在啟動相機...</string>
+    <string name="camera_group_info">拍攝照片將存儲到: %s</string>
+    <string name="camera_detected">✓ 已檢測到綠色圓形</string>
+    <string name="camera_not_detected">✗ 未檢測到綠色圓形</string>
+    <string name="camera_taking_photo">📸 正在拍攝照片...</string>
+    <string name="camera_photo_failed">❌ 拍照失敗</string>
+    <string name="camera_photo_failed_detail">拍照失敗: %s</string>
+    <string name="camera_preview_with_marker">📷 照片預覽中 (已偵測到綠色標記)</string>
+    <string name="camera_preview">📷 照片預覽中 - 請選擇使用或重拍</string>
+    <string name="camera_photo_preview_title">照片預覽</string>
+    <string name="camera_photo_preview_message">您要使用這張照片還是重新拍攝?</string>
+    <string name="camera_photo_saved">✅ 照片已保存 - 可進行分析</string>
+    <string name="camera_photo_saved_short">照片已保存</string>
+    <string name="camera_save_failed">保存失敗: %s</string>
+    <string name="camera_detecting">🔍 相機已啟動,正在檢測...</string>
+    <string name="camera_ready">📷 相機已就緒</string>
+    <string name="camera_startup_failed">❌ 相機啟動失敗</string>
+    <string name="camera_startup_failed_short">相機啟動失敗</string>
+    <string name="camera_green_marker">✓ 綠色標記</string>
+    <string name="detection_status_not_detected">未檢測到綠色圓形</string>
+    <string name="capture_button">拍照</string>
+    <string name="analyze_button">分析</string>
+    <string name="detection_overlay_desc">綠色圓形檢測覆蓋層</string>
+    <string name="preview_image_desc">照片預覽</string>
+
+    <string name="analysis_initializing">正在初始化分析...</string>
+    <string name="analysis_initializing_short">正在初始化...</string>
+    <string name="analysis_progress_zero">0%</string>
+    <string name="analysis_display_tissue">顯示組織: </string>
+    <string name="analysis_analyzing">正在分析 %s</string>
+    <string name="analysis_detecting_marker">正在檢測綠色標記 (%1$.1f mm)...</string>
+    <string name="analysis_using_camera_marker">使用相機偵測的綠色標記 (%1$.1f mm)...</string>
+    <string name="analysis_recounting_marker_pixels">正在精確計數標記像素...</string>
+    <string name="analysis_marker_detected">✓ 檢測到綠色標記 (%1$.1f mm 已校準)</string>
+    <string name="analysis_marker_calibration_failed">⚠ 檢測到標記但校準失敗</string>
+    <string name="analysis_marker_not_detected">⚠ 未檢測到綠色標記 (%1$.1f mm),將顯示相對面積</string>
+    <string name="manual_mark_green_circle">🎯 手動標記綠圓 (%1$.1f mm)</string>
+    <string name="manual_mark_instruction">請點擊綠色圓形標記的中心位置</string>
+    <string name="manual_mark_success">✓ 手動標記成功，正在重新分析...</string>
+    <string name="analysis_preparing">準備執行多模型推論...</string>
+    <string name="analysis_inference_failed">多模型推論失敗</string>
+    <string name="analysis_failed">分析失敗: %s</string>
+    <string name="analysis_init_success">多模型系統初始化成功</string>
+    <string name="analysis_init_failed">多模型系統初始化失敗</string>
+    <string name="analysis_init_timeout">多模型系統初始化超時,請重試</string>
+    <string name="analysis_image_load_failed">圖像載入失敗</string>
+    <string name="analysis_select_group">選擇要保存到的群組</string>
+    <string name="analysis_create_new_group">創建新群組...</string>
+    <string name="analysis_create_group_title">創建新的分析群組</string>
+    <string name="analysis_group_name_hint">例如:張三 - 腿部傷口</string>
+    <string name="analysis_group_location_hint">例如:左腿膝蓋</string>
+    <string name="analysis_create_and_save">創建並保存</string>
+    <string name="analysis_enter_group_name">請輸入群組名稱</string>
+    <string name="analysis_group_created">已創建分析群組：%s</string>
+    <string name="analysis_saved_to_group">分析結果已保存到群組: %s</string>
+    <string name="analysis_save_success_title">保存成功</string>
+    <string name="analysis_save_success_message">分析結果已保存到群組「%s」\n是否要查看歷史紀錄(分析)?</string>
+    <string name="analysis_continue">繼續拍照</string>
+    <string name="analysis_save_failed">保存失敗: %s</string>
+    <string name="analysis_save_failed_log">保存分析結果失敗</string>
+    <string name="analysis_view">查看</string>
+    <string name="analysis_display_overlay">彩色疊加圖</string>
+    <string name="analysis_display_grayscale">灰階圖</string>
+    <string name="analysis_display_original">原圖</string>
+    <string name="analysis_display_length">長度標註圖</string>
+    <string name="analysis_showing_overlay">顯示彩色疊加圖</string>
+    <string name="analysis_showing_grayscale">顯示灰階分割圖</string>
+    <string name="analysis_showing_original">顯示原始圖片</string>
+    <string name="analysis_showing_length">顯示長度標註圖</string>
+    <string name="analysis_complete">多模型分析完成 - 健康評分: %.1f/100</string>
+    <string name="analysis_image">分析圖像</string>
+    <string name="analysis_waiting">等待分析...</string>
+    <string name="analysis_display_mode">顯示模式: </string>
+    <string name="analysis_save_to_group">保存到群組</string>
+    <string name="analysis_all_tissues">全部組織</string>
+    <string name="analysis_input_barcode">請輸入病歷號</string>
+    <string name="analysis_barcode_hint">病歷號 (ID)</string>
+    <string name="analysis_select_wound_location_id">選擇傷口部位 (ID: %s)</string>
+    <string name="analysis_add_new_wound_location">➕ 新增此病患傷口部位</string>
+    <string name="analysis_uncalibrated">未校準</string>
+    <string name="analysis_wound_bed_area">傷口床面積</string>
+    <string name="analysis_save_success_toast">保存成功！</string>
+    <string name="analysis_saved_to_id_location">已保存至：ID: %1$s - %2$s</string>
+    <string name="analysis_continue_same_patient">繼續拍照 (同病患)</string>
+    <string name="analysis_view_details">查看詳情</string>
+    <string name="analysis_shoot_next_patient">拍攝下個病患</string>
+    <string name="analysis_unnamed">未命名</string>
+    <string name="analysis_unnamed_group">未命名群組</string>
+    <string name="analysis_ref_marker_calibrated">✓ 參考標記 (Ø%.1f mm)</string>
+    <string name="analysis_ref_marker">✓ 參考標記</string>
+    <string name="analysis_ratio_100_base">  比例: 100% (基準範圍)</string>
+    <string name="analysis_click_green_center">請點擊圖片內的綠圓中心</string>
+    <string name="analysis_complete_toast">分析完成！</string>
+    
+    <string name="analysis_generating_image">正在為低配置模式產生圖片，請稍候...</string>
+
+    <string name="analyzer_stable">✓ 檢測穩定</string>
+    <string name="analyzer_detected">✓ 已檢測到綠色圓形</string>
+    <string name="analyzer_detecting">⚡ 偵測中...</string>
+    <string name="analyzer_not_detected">✗ 未檢測到綠色圓形</string>
+    <string name="analyzer_no_valid_circle">未檢測到符合條件的綠色圓形</string>
+    <string name="analyzer_found_marker">檢測到綠色圓形標記 (%1$.1f mm)</string>
+    <string name="analyzer_error">檢測錯誤: %s</string>
+    <string name="calib_report_title">=== 綠圓校準報告 ===</string>
+    <string name="calib_std_diameter">標準圓直徑: %s mm</string>
+    <string name="calib_detected_radius">檢測圓半徑: %d 像素</string>
+    <string name="calib_image_size">影像尺寸: %1$dx%2$d</string>
+    <string name="calib_ratio_px_mm">轉換比例: %s 像素/毫米</string>
+    <string name="calib_ratio_mm_px">轉換比例: %s 毫米/像素</string>
+    <string name="calib_1cm2_px">1cm² = %d 像素</string>
+    <string name="calib_valid">校準有效,可以進行測量</string>
+    <string name="calib_invalid_recalib">建議重新校準或調整拍攝距離</string>
+    <string name="calib_ratio_abnormal">比例異常: %s 像素/毫米</string>
+    <string name="calib_radius_abnormal">圓半徑異常: %d 像素</string>
+    <string name="recom_no_marker">⚠️ 未檢測到綠色標記,無法計算實際尺寸</string>
+    <string name="recom_put_marker">💡 建議在傷口旁放置綠色圓形貼紙以獲得精確測量</string>
+    <string name="recom_necrotic_high">⚠️ 壞死組織比例較高(%d%),建議清創處理</string>
+    <string name="recom_necrotic_med">⚡ 存在壞死組織(%d%),需持續觀察</string>
+    <string name="recom_slough_high">⚠️ 腐肉組織較多(%d%),建議清創</string>
+    <string name="recom_granulation_high">✓ 肉芽組織良好(%d%),傷口癒合進展順利</string>
+    <string name="recom_granulation_low">💡 肉芽組織較少(%d%),可能需要促進組織生長</string>
+    <string name="recom_epi_high">✓ 上皮化進展良好(%d%)</string>
+
+    <string name="report_title">=== 多模型傷口分析報告 ===</string>
+    <string name="report_analysis_time">分析時間: %s</string>
+    <string name="report_group">群組: %s</string>
+    <string name="report_location">位置: %s</string>
+    <string name="report_calibration_info">📏 校準信息:</string>
+    <string name="report_marker_detected">  ✓ 檢測到綠色標記 (%1$.1f mm)</string>
+    <string name="report_reference_diameter">  ✓ 參考物直徑: %1$.1f mm (%1$.1f mm)</string>
+    <string name="report_calibration_factor">  ✓ 校準因子: %s cm²</string>
+    <string name="report_reference_pixel_diameter">  ✓ 參考圓像素直徑: %s px</string>
+    <string name="report_circularity">  ✓ 圓形度: %s%%</string>
+    <string name="report_max_length">  最大長度: %s cm</string>
+    <string name="report_no_marker">⚠ 未檢測到綠色標記,無法計算實際面積</string>
+    <string name="report_tissue_distribution">組織分佈分析:</string>
+    <string name="report_pixel_count">  像素數: %d</string>
+    <string name="report_actual_area">  實際面積: %s</string>
+    <string name="report_relative_area">  相對面積: %s 單位²</string>
+    <string name="report_percentage">  比例: %s%%</string>
+    <string name="report_overall_statistics">整體統計:</string>
+    <string name="report_total_pixels">• 總像素數: %d</string>
+    <string name="report_total_wound_area">• 傷口總面積: %s</string>
+    <string name="report_tissue_per_cm2">每 cm² 組織分佈:</string>
+    <string name="report_health_score">• 健康評分: %s/100</string>
+    <string name="report_processing_time">• 處理時間: %d ms</string>
+    <string name="report_assessment_result">評估結果:</string>
+    <string name="report_excellent_healing">✓ 傷口癒合狀況良好</string>
+    <string name="report_recommendation_maintain">建議: 繼續保持當前護理方式</string>
+    <string name="report_normal_healing">○ 傷口癒合進展正常</string>
+    <string name="report_recommendation_monitor">建議: 密切觀察並保持清潔</string>
+    <string name="report_needs_attention">△ 傷口需要加強護理</string>
+    <string name="report_recommendation_consult">建議: 建議諮詢醫療專業人員</string>
+    <string name="report_serious_attention">⚠ 傷口狀況需要關注</string>
+    <string name="report_recommendation_urgent">建議: 請盡快諮詢醫療專業人員</string>
+    <string name="report_note_calibrated">備註: 面積計算基於綠色標記校準 (%1$.1f mm標準貼紙)</string>
+    <string name="report_note_uncalibrated">備註: 未進行校準,顯示相對面積值</string>
+    <string name="tissue_wound_area">傷口範圍</string>
+    <string name="tissue_granulation">肉芽組織</string>
+    <string name="tissue_slough">腐肉組織</string>
+    <string name="tissue_necrosis">壞死組織</string>
+    <string name="tissue_epithelial">上皮化組織</string>
+    <string name="tissue_tendon">肌腱組織</string>
+    <string name="tissue_adhesive">黏合組織</string>
+    <string name="trend_max_length">最大長度</string>
+    <string name="detail_max_length">最大長度: %.2f cm</string>
+    <string name="detail_chart_max_length_trend">最大長度趨勢</string>
+
+    <string name="history_title">歷史照片</string>
+    <string name="history_click_to_delete">點擊圖片進行刪除</string>
+    <string name="history_finish_delete">完成刪除</string>
+    <string name="history_delete_images">刪除模式</string>
+    <string name="history_select_gallery">從相簿匯入</string> 
+    <string name="history_image_selection">圖片選擇</string>
+    <string name="history_use_image_question">您要使用這張圖片進行分析嗎？</string>
+    <string name="history_image_copied">圖片已複製至應用目錄</string>
+    <string name="history_copy_failed">複製失敗: %s</string>
+    <string name="history_select_from_gallery">從圖庫選擇</string>
+    <string name="history_no_records">尚無照片紀錄</string>
+
+    <string name="history_analysis_title">病患管理</string>
+    <string name="history_analysis_search_hint">搜尋姓名、部位或 ID</string> 
+    <string name="history_analysis_add_group">+ 建立新病歷</string>
+    <string name="history_analysis_add_description">為不同區域或患者的傷口創建專門的分析群組</string>
+    <string name="history_analysis_enter_name">請輸入群組名稱</string>
+    <string name="history_analysis_duplicate_name">已存在相同名稱的群組</string>
+    <string name="history_analysis_group_created">已創建分析群組：%s</string>
+    <string name="history_analysis_generating_pdf">正在生成 PDF 報告...</string>
+    <string name="history_analysis_pdf_generated">PDF 報告已生成</string>
+    <string name="history_analysis_pdf_failed">PDF 生成失敗</string>
+    <string name="history_analysis_error">錯誤: %s</string>
+    <string name="history_analysis_pdf_filename">傷口分析報告_%s_%s.pdf</string>
+    <string name="history_analysis_pdf_title">傷口分析報告</string>
+    <string name="history_pdf_title">傷口分析報告</string>
+    <string name="history_analysis_manage_groups">管理您的傷口追蹤群組</string>
+    <string name="history_analysis_your_groups">您的分析群組</string>
+    <string name="history_analysis_no_groups">尚無病歷群組，請建立一個開始追蹤</string>
+    <string name="history_analysis_delete_confirm_title">刪除確認</string>
+    <string name="history_analysis_delete_confirm_message">確定要刪除群組「%s」嗎？\n這將刪除該群組中的所有分析記錄。</string>
+    <string name="history_analysis_group_deleted">已刪除群組：%s</string>
+    <string name="history_analysis_location">位置: %s</string>
+    <string name="history_analysis_location_unspecified">未指定</string>
+    <string name="history_analysis_created_at">創建於: %s</string>
+    <string name="history_analysis_record_count">分析記錄: %d 筆</string>
+    <string name="history_analysis_no_records">尚無分析記錄</string>
+    <string name="history_analysis_no_records_to_export">群組中沒有分析記錄可匯出</string>
+    <string name="history_analysis_cannot_share_pdf">無法分享 PDF: %s</string>
+    <string name="history_scan_success">掃描成功: %s</string>
+    <string name="history_search_not_found">找不到符合搜尋條件的病歷</string>
+    <string name="history_patient_count">病患總數: %d</string>
+    <string name="history_patient_count_placeholder">病患總數: 0</string>
+    <string name="history_delete_confirm_msg">確定要刪除病歷號 %s 嗎？</string>
+    <string name="history_delete_success">群組已刪除</string>
+    <string name="history_pdf_patient_id">病歷號: %s</string>
+    <string name="history_pdf_location">傷口位置: %s</string>
+    <string name="history_pdf_created">創建時間: %s</string>
+    <string name="history_pdf_record_count">分析記錄數: %d 筆</string>
+    <string name="history_pdf_first_record">首次分析: %s</string>
+    <string name="history_pdf_last_record">最後分析: %s</string>
+    <string name="history_pdf_gen_time">報告生成時間: %s</string>
+    <string name="history_pdf_app_gen">由 iHealing Future 應用程式生成</string>
+    <string name="history_pdf_page_record">分析記錄 %1$d / %2$d</string>
+    <string name="history_pdf_analysis_time">分析時間: %s</string>
+    <string name="history_pdf_original_pic">原始照片</string>
+    <string name="history_pdf_mask_pic">組織分析圖</string>
+    <string name="history_pdf_page_num">第 %d 頁</string>
+    <string name="history_pdf_report_num">分析報告 %1$d / %2$d</string>
+    <string name="history_pdf_trend_title">傷口癒合趨勢分析</string>
+    <string name="history_pdf_trend_summary">統計摘要:</string>
+    <string name="history_pdf_trend_duration">• 追蹤期間: %d 天</string>
+    <string name="history_pdf_trend_initial">• 初始面積: %.2f cm²</string>
+    <string name="history_pdf_trend_current">• 當前面積: %.2f cm²</string>
+    <string name="history_pdf_trend_change">• 面積變化: %1$s%2$.2f cm² (%3$s%4$.1f%%)</string>
+    <string name="history_pdf_trend_eval">評估: %s</string>
+    <string name="history_pdf_trend_excellent">✓ 傷口明顯縮小，癒合進展良好</string>
+    <string name="history_pdf_trend_good">✓ 傷口逐漸縮小，持續改善中</string>
+    <string name="history_pdf_trend_stable">→ 傷口面積穩定，建議持續監測</string>
+    <string name="history_pdf_trend_bad">⚠ 傷口面積增加，建議諮詢醫療專業人員</string>
+    <string name="history_share_subject">傷口分析報告 - %s</string>
+    <string name="history_share_text">這是由 iHealing Future 應用程式生成的傷口分析報告</string>
+    <string name="history_list_barcode">病歷號: %s</string>
+    <string name="history_list_location">位置: %s</string>
+    <string name="history_list_created">建立日期: %s</string>   
+    <string name="history_list_records">分析記錄: %d 筆</string>
+
+    <string name="wound_detail_invalid_group">無效的群組 ID</string>
+    <string name="wound_detail_title">分析記錄 - %s</string>
+    <string name="wound_detail_need_two_records">至少需要2筆記錄才能進行比較</string>
+    <string name="wound_detail_select_compare">選擇比較記錄</string>
+    <string name="wound_detail_select_different">請選擇不同的記錄進行比較</string>
+    <string name="wound_detail_compare_title">分析比較結果</string>
+    <string name="wound_detail_export_report">匯出PDF</string> 
+    <string name="wound_detail_export_developing">匯出功能開發中</string>
+    <string name="wound_detail_location">位置: %s</string>
+    <string name="wound_detail_location_unspecified">未指定</string>
+    <string name="wound_detail_created_at">創建於: %s</string>
+    <string name="wound_detail_no_data">沒有分析數據可顯示</string>
+    <string name="wound_detail_size_trend">傷口大小趨勢 - %s</string>
+    <string name="wound_detail_take_photo">拍照分析</string>
+    <string name="wound_detail_area_label">傷口面積 (cm²)</string>
+    <string name="wound_detail_trend_info">時間軸顯示傷口面積變化趨勢 (基於綠色標記校準)</string>
+    <string name="wound_detail_delete_confirm_title">刪除確認</string>
+    <string name="wound_detail_delete_confirm_message">確定要刪除這筆分析記錄嗎？</string>
+    <string name="wound_detail_record_deleted">分析記錄已刪除</string>
+    <string name="wound_detail_delete_failed">刪除失敗: %s</string>
+    <string name="wound_detail_analysis_detail">分析詳情</string>
+    <string name="wound_detail_view_original">查看原圖</string>
+    <string name="wound_detail_no_app_for_image">沒有找到可以開啟圖片的應用程式</string>
+    <string name="wound_detail_image_open_failed">無法開啟圖片: %s</string>
+    <string name="wound_detail_area">傷口面積: %.2f cm²</string>
+    <string name="wound_detail_analysis_complete">分析完成</string>
+    <string name="wound_detail_analysis_records">分析紀錄列表</string>
+    <string name="wound_detail_click_to_delete">點擊分析記錄進行刪除</string>
+    <string name="wound_detail_finish_delete">完成刪除</string>
+    <string name="wound_detail_delete_records">刪除記錄</string>
+    <string name="wound_detail_no_records">此群組尚無分析記錄\n\n從「歷史照片」進行分析後\n可以選擇保存到此群組</string>
+    <string name="wound_detail_group_name">病患姓名</string>
+    <string name="wound_detail_group_location_default">傷口位置</string>
+    <string name="wound_detail_group_created_default">創建於: 2023/01/01</string>
+    <string name="wound_detail_trend_chart">趨勢圖</string>
+    <string name="wound_detail_compare">對比分析</string>
+    <string name="wound_detail_pie_chart">組織圓餅圖</string>
+    <string name="wound_detail_creation_date">建立日期: %s</string>
+    <string name="wound_detail_delete_title">刪除確認</string> 
+    <string name="wound_detail_delete_message">確定要刪除此傷口群組及其所有紀錄嗎？此操作無法復原。</string> 
+    <string name="wound_detail_delete_success">已刪除傷口群組</string> 
+    <string name="wound_detail_chart_not_enough_data">資料不足，無法顯示趨勢圖</string> 
+    <string name="wound_detail_no_records_export">沒有紀錄可匯出</string> 
+    <string name="wound_detail_generating_pdf">正在產生 PDF 報告...</string> 
+    <string name="wound_detail_pdf_title">糖尿病傷口分析報告</string> 
+    <string name="wound_detail_record_count">分析記錄總數: %d</string> 
+    <string name="wound_detail_export_time">報告產生時間: %s</string> 
+    <string name="wound_detail_analysis_time">分析時間: %s</string> 
+    <string name="wound_detail_pdf_success">PDF 已儲存至: %s</string> 
+    <string name="wound_detail_share_report">分享報告</string> 
+    <string name="wound_detail_pdf_failed">產生報告失敗: %s</string> 
+    <string name="wound_detail_permission_denied">需要權限才能匯出</string> 
+    <string name="wound_detail_read_error">無法讀取報告</string> 
+    <string name="wound_detail_not_found">找不到群組資料</string> 
+    <string name="wound_detail_invalid_id">無效的群組 ID</string> 
+    <string name="wound_detail_no_data_to_show">沒有分析數據可顯示</string>
+    <string name="wound_detail_no_area_data">無法從分析報告中提取傷口大小數據\n請確保分析報告包含面積資訊</string>
+    <string name="wound_detail_click_to_delete_record">點擊分析記錄進行刪除</string>
+    <string name="wound_detail_no_app_found">沒有找到可以開啟圖片的應用程式</string>
+
+    <string name="trend_assessment_increasing">📈 趨勢評估: 傷口面積呈現上升趨勢\n💡 建議: 傷口面積增大，建議盡快就醫諮詢醫生</string>
+    <string name="trend_assessment_stable">➡️ 趨勢評估: 傷口面積維持平穩\n💡 建議: 傷口面積無明顯變化，建議諮詢醫生評估是否需要更換敷料</string>
+    <string name="trend_assessment_decreasing">📉 趨勢評估: 傷口面積呈現下降趨勢\n💡 建議: 傷口正在改善中，請繼續保持目前的護理方式</string>
+    <string name="trend_assessment_insufficient">📊 資料不足，需要至少 2 筆分析記錄才能評估趨勢</string>
+
+    <string name="image_delete_confirm_title">刪除確認</string>
+    <string name="image_delete_confirm_message">您確定要刪除這張圖片嗎？</string>
+    <string name="image_delete_success">圖片刪除成功</string>
+    <string name="image_delete_failed">圖片刪除失敗</string>
+    <string name="image_analyzing">正在分析圖片...</string>
+    <string name="image_analysis_failed">啟動分析失敗: %s</string>
+
+    <string name="dialog_comparison_title">選擇比較紀錄</string>
+    <string name="dialog_comparison_hint">請選擇兩筆不同時間的紀錄進行比對，以觀察傷口變化趨勢。</string>
+    <string name="dialog_comparison_first">基準紀錄 (舊)</string>
+    <string name="dialog_comparison_second">對照紀錄 (新)</string>
+    <string name="dialog_comparison_vs">VS</string>
+    <string name="dialog_comparison_result_title">傷口前後對比分析</string>
+    <string name="dialog_comparison_result_visual">視覺對比</string>
+    <string name="dialog_comparison_result_baseline">基準 (Before)</string>
+    <string name="dialog_comparison_result_current">當前 (After)</string>
+    <string name="dialog_comparison_result_data">詳細數據分析</string>
+    <string name="dialog_comparison_result_hint">提示：可截圖保存此報告，或點擊「匯出報告」功能</string>
+
+    <string name="dialog_analysis_title">分析報告</string>
+    <string name="dialog_analysis_loading">正在載入分析報告...</string>
+
+    <string name="dialog_chart_title">傷口癒合趨勢圖</string>
+    <string name="dialog_chart_note">X軸: 分析次數 / Y軸: 面積(cm²)</string>
+    <string name="dialog_chart_legend">傷口面積 (cm²)</string>
+    <string name="dialog_chart_trend_good">傷口縮小了 %d%%，癒合狀況良好。</string>
+    <string name="dialog_chart_trend_bad">傷口擴大了 %d%%，請注意感染風險。</string>
+    <string name="dialog_chart_trend_stable">傷口面積無明顯變化。</string>
+
+    <string name="dialog_add_group_name_hint">病患姓名 / 群組名稱</string>
+    <string name="dialog_add_group_location_hint">傷口部位 (例如: 左腳背)</string>
+
+    <string name="item_record_ratio">分割比例: %s</string>
+    <string name="item_record_view_report">點擊查看詳細報告</string>
+    <string name="item_record_area">面積: %.2f cm²</string> 
+    
+    <string name="select_record">選擇紀錄：</string>
+
+    <string name="detail_no_data_label">無數據</string>
+    <string name="detail_pie_no_data">無法提取組織數據</string>
+    <string name="detail_pie_center">組織分佈</string>
+    
+    <string name="detail_pie_main_tissue">主要組織: %1$s (%2$.1f%%)\n</string>
+    
+    <string name="detail_pie_warn_necrosis">⚠️ 壞死組織比例偏高，建議清創處理。</string>
+    <string name="detail_pie_good_healing">✓ 癒合組織佔優，傷口狀況良好。</string>
+    <string name="detail_pie_warn_slough">⚠️ 存在腐肉組織，需注意感染風險。</string>
+    <string name="detail_pie_monitor">持續觀察組織變化。</string>
+    <string name="detail_edit_barcode">修改病歷號</string>
+    <string name="detail_edit_location">修改傷口部位</string>
+    <string name="detail_edit_success">已更新</string>
+    <string name="detail_edit_failed">儲存失敗: %s</string>
+    <string name="detail_chart_cannot_extract">無法提取數據</string>
+    <string name="detail_chart_y_axis">%s 面積 (cm²)</string>
+    <string name="detail_chart_y_axis_length">%s (cm)</string>
+    <string name="detail_chart_initial_current_dynamic">%1$s: 最初 %2$.2f %4$s -> 目前 %3$.2f %4$s\n</string>
+    <string name="detail_chart_shrink">縮小了 %d%%，癒合狀況良好。</string>
+    <string name="detail_chart_expand">擴大了 %d%%，請注意感染風險。</string>
+    <string name="detail_chart_no_change">面積無明顯變化。</string>
+    <string name="detail_chart_increase">面積增加 %.2f cm² (%d%%)</string>
+    <string name="detail_chart_decrease">面積減少 %.2f cm² (%d%%)</string>
+    <string name="detail_compare_time_error">基準紀錄的時間不能比對照紀錄還新！請重新選擇。</string>
+    <string name="detail_compare_same_error">請選擇兩個不同的紀錄進行比較。</string>
+    <string name="detail_compare_invalid">無法取得有效的面積數據進行比對。</string>
+    <string name="detail_compare_diff_title">面積變化: %1$.2f cm² -> %2$.2f cm²\n</string>
+    <string name="detail_compare_shrink">縮小: %.2f cm² (改善)</string>
+    <string name="detail_compare_expand">擴大: %.2f cm² (注意)</string>
+    <string name="detail_record_unknown_id">未知病歷號</string>
+    <string name="detail_record_unknown_loc">未知位置</string>
+    <string name="detail_record_barcode">病歷號: %s</string>
+    <string name="detail_record_location">位置: %s</string>
+    <string name="detail_export_pic_fail">圖片載入失敗</string>
+    <string name="detail_img_not_found">找不到該類型的圖片</string>
+    <string name="detail_record_area">面積: %.2f cm²</string>
+    <string name="detail_record_view">查看分析報告</string>
+    <string name="detail_record_delete_msg">確定要刪除這筆分析紀錄嗎？</string>
+    <string name="detail_delete_title">刪除確認</string>
+    <string name="detail_delete_failed">刪除失敗</string>
+    <string name="settings_check_update">檢查版本更新</string>
+    <string name="update_checking">正在檢查最新版本...</string>
+    <string name="update_already_latest">目前已是最新版本 (%s)</string>
+    <string name="update_found_title">發現新版本！</string>
+    <string name="update_downloading">正在下載更新檔...</string>
+    <string name="update_download_success">下載完成，準備安裝</string>
+    <string name="update_download_failed">下載失敗：%s</string>
+    <string name="update_check_failed">檢查更新失敗：%s</string>
+    <string name="settings_tuning_title">綠圓辨識微調</string>
+    <string name="settings_color_tolerance">顏色寬容度 (1=嚴格, 5=隨和)</string>
+    <string name="settings_color_tolerance_desc">預設為3。若環境反光/陰影導致抓不到貼紙，可調向5；若常誤抓綠色床單，可調向1。</string>
+    <string name="settings_search_area">點擊搜尋範圍</string>
+    <string name="settings_search_area_desc">要求護理師點擊綠圓時的準確度。若手指較粗易點歪，可設為大。</string>
+    
+    <string-array name="settings_search_area_options">
+        <item>小 (要求點擊精準，運算最快)</item>
+        <item>中 (預設平衡)</item>
+        <item>大 (隨意點擊，掃描範圍廣)</item>
+    </string-array>
+
+    <string-array name="settings_display_modes">
+        <item>疊加圖 (Overlay)</item>
+        <item>原圖 (Original)</item>
+        <item>灰階圖 (Grayscale)</item>
+        <item>長度標註圖 (Length)</item>
+    </string-array>
+    <string-array name="detail_display_modes">
+        <item>彩色疊加圖 (Overlay)</item>
+        <item>灰階分析圖 (Mask)</item>
+        <item>原始照片 (Original)</item>
+        <item>長度標註圖 (Length)</item>
+        <item>組織九宮格 (Tissue Grid)</item>
+    </string-array>
+
+    <string name="analysis_time_taken">分析完成。耗時: %d ms</string>
+    <string name="analysis_saving_report">正在儲存照片與產生報告...</string>
+    <string name="error_out_of_memory">記憶體不足(OOM)</string>
+
+    <string name="update_found_msg">最新版本：%1$s\n目前版本：%2$s\n檔案大小：%3$s\n\n【更新內容】\n%4$s\n\n是否立即下載並安裝更新？</string>
+    <string name="update_unknown_size">未知大小</string>
+
+    <string name="btn_view">查看</string>
+
+    <string name="export_csv_start">開始在背景匯出 CSV，請稍候...</string>
+    <string name="export_csv_success">CSV 匯出成功！已儲存至下載資料夾</string>
+    <string name="export_csv_failed">CSV 匯出失敗: %s</string>
+    <string name="export_zip_start">開始在背景打包 ZIP...\n(包含大量照片，您可以離開此畫面，完成後會自動通知)</string>
+    <string name="export_no_data">沒有資料可匯出</string>
+    <string name="export_zip_success">ZIP 打包成功！已儲存至下載資料夾</string>
+    <string name="export_zip_failed">ZIP 打包失敗: %s</string>
+    <string name="export_share_report">分享報表</string>
+
+    <string name="update_download_started">已開始在背景下載更新！\n您可以離開此畫面，等待下載完成後請下拉通知列點擊安裝。</string>
+    <string name="update_download_start_failed">啟動下載失敗: %s</string>
+    <string name="update_download_sys_failed">系統下載失敗，錯誤碼: %s</string>
+    <string name="update_download_file_missing">下載程序結束，但找不到安裝檔案</string>
+    
+    <string name="analysis_auto_searching_marker">正在自動搜尋綠色標記...</string>
+    <string name="analysis_manual_remark">手動重新標記</string>
+    <string name="analysis_invalid_data">無效的分析資料</string>
+    <string name="analysis_image_gen_failed">產生圖片失敗: %s</string>
+
+    <string name="settings_unsaved_changes">您的設定有變動，是否要儲存後離開？</string>
+    <string name="settings_save_and_exit">儲存並離開</string>
+    <string name="settings_exit_directly">直接離開</string>
+    <string name="update_notification_title">%s 更新</string>
+    <string name="update_notification_desc">正在下載最新版本 v%s...</string>
+    <string name="update_auto_install_failed">自動安裝啟動失敗，請下拉通知列點擊檔案安裝</string>
+
+    <string name="detail_chart_new_data">\n新增了分析數值，請持續追蹤。</string>
+    <string name="detail_chart_warning_new_tissue">\n警告：出現了新的此類組織！</string>
+    <string name="detail_chart_good_no_tissue">\n狀況良好：目前無此類組織。</string>
+
+    <string name="error_detect_failed">偵測失敗</string>
+    <string name="error_analysis_failed">分析失敗</string>
+    <string name="error_invalid_analysis_data">無效分析資料</string>
+    <string name="error_save_failed">儲存失敗</string>
+    <string name="error_manual_mark_failed">手動標記校準失敗</string>
+
+    <string name="update_ready_message">更新檔已在背景下載完成，是否立即執行安裝？</string>
+    <string name="update_install_now">立即安裝</string>
+    <string name="update_install_later">稍後</string>
+    <string name="update_hide_to_bg">隱藏至背景</string>
+    <string name="export_csv_loading">正在產生 CSV，請稍候...</string>
+    <string name="export_zip_loading">正在打包 ZIP 檔案，請稍候...</string>
+
+</resources>

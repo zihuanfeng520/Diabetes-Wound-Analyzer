@@ -1,0 +1,97 @@
+{
+  "models": [
+    {
+      "id": "gt_tissue",
+      "name": "傷口範圍",
+      "version": "170",
+      "fileName": "GT_model_170.tflite",
+      "enabled": true,
+      "color": "#FF0000",
+      "inputSize": 512,
+      "threshold": 0.5,
+      "minNoiseRatio": 0.001,
+      "scoreWeight": 0.5,
+      "preprocessing": "rgb_0_255",
+      "description": "傷口範圍檢測模型 (含雜訊過濾門檻)"
+    },
+    {
+      "id": "bond",
+      "name": "黏合組織",
+      "version": "1",
+      "fileName": "bond.tflite",
+      "enabled": true,
+      "color": "#0000FF", 
+      "inputSize": 512,
+      "threshold": 0.5,
+      "scoreWeight": 0.0,
+      "preprocessing": "rgb_0_255",
+      "description": "黏合組織檢測"
+    },
+    {
+      "id": "epithelization",
+      "name": "上皮化組織",
+      "version": "045",
+      "fileName": "Epithelization_045.tflite",
+      "enabled": true,
+      "color": "#00FF00",
+      "inputSize": 512,
+      "threshold": 0.5,
+      "scoreWeight": 1.0,
+      "preprocessing": "rgb_0_255",
+      "description": "上皮化組織檢測"
+    },
+    {
+      "id": "granulation",
+      "name": "肉芽組織",
+      "version": "2",
+      "fileName": "Granulation_Tissue.tflite",
+      "enabled": true,
+      "color": "#FF9800",
+      "inputSize": 512,
+      "threshold": 0.5,
+      "scoreWeight": 0.8,
+      "preprocessing": "rgb_0_255",
+      "description": "肉芽組織檢測"
+    },
+    {
+      "id": "slough",
+      "name": "腐肉組織",
+      "version": "1",
+      "fileName": "Slough.tflite",
+      "enabled": true,
+      "color": "#FFFF00",
+      "inputSize": 512,
+      "threshold": 0.5,
+      "scoreWeight": -1.5,
+      "preprocessing": "rgb_0_255",
+      "description": "腐肉組織檢測"
+    },
+    {
+      "id": "tendon",
+      "name": "肌腱組織",
+      "version": "3",
+      "fileName": "Tendon.tflite",
+      "enabled": true,
+      "color": "#8B4513",
+      "inputSize": 512,
+      "threshold": 0.5,
+      "scoreWeight": -2.0,
+      "preprocessing": "rgb_0_255",
+      "description": "肌腱組織檢測"
+    },
+    {
+      "id": "necrotic_tissue",
+      "name": "壞死組織",
+      "version": "2",
+      "fileName": "Necrotic_Tissue.tflite",
+      "enabled": true,
+      "color": "#000000",
+      "inputSize": 512,
+      "threshold": 0.5,
+      "scoreWeight": -2.0,
+      "preprocessing": "rgb_0_255",
+      "description": "壞死組織檢測"
+    }
+  ],
+  "lastUpdated": "2026-03-20"
+}

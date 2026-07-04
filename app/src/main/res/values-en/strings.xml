@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iHealing Future</string>
+    <string name="language">English</string>
+    <string name="select_language">Select Language</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+    <string name="back">Back</string>
+    <string name="btn_back">← Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="create">Create</string>
+    <string name="close">Close</string>
+    <string name="compare">Compare</string>
+    <string name="use">Use</string>
+    <string name="retake">Retake</string>
+    <string name="continue_text">Continue</string>
+    <string name="view">View</string>
+    <string name="guest">Guest</string>
+    <string name="version">Version %s</string>
+    <string name="version_default">Version 1.0.0</string>
+    <string name="image_thumbnail">Image Thumbnail</string>
+    <string name="app_logo">App Logo</string>
+
+    <string name="welcome_title">iHealing Future</string> 
+    <string name="welcome_subtitle">Pro Analysis • Smart Tracking • Safe Care</string> 
+    <string name="welcome_message">Welcome to iHealing Future</string>
+    <string name="app_description">Waiting for write in</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="guest_login">Guest Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="forgot_password_instruction">Please enter the email address you used to register, and we will send you password reset instructions.</string>
+    <string name="dialog_login_title">Login</string>
+    <string name="dialog_register_title">Register</string>
+    <string name="dialog_forgot_password_title">Forgot Password</string>
+    <string name="dialog_positive_login">Login</string>
+    <string name="dialog_positive_register">Register</string>
+    <string name="dialog_positive_submit">Submit</string>
+    <string name="dialog_negative_cancel">Cancel</string>
+    <string name="toast_enter_username">Please enter username</string>
+    <string name="toast_enter_password">Please enter password</string>
+    <string name="toast_enter_valid_email">Please enter a valid email</string>
+    <string name="toast_password_min_length">Password must be at least 6 characters</string>
+    <string name="toast_password_mismatch">Passwords do not match</string>
+    <string name="toast_register_success">Registration successful, please login</string>
+    <string name="toast_password_reset_sent">Password reset email has been sent to %s</string>
+    <string name="toast_missing_permissions">Missing required permissions</string>
+
+    <string name="home_welcome">Welcome to Wound Management System</string>
+    <string name="home_camera">Photo Recognition</string>
+    <string name="home_history">History Photos</string>
+    <string name="home_analysis">Patient Management</string>
+    <string name="home_placeholder1">Feature 1</string>
+    <string name="home_placeholder2">Feature 2</string>
+    <string name="home_placeholder3">Feature 3</string>
+    <string name="home_reports">Statistical Reports</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_placeholder_feature">Feature %d</string>
+    <string name="home_scan_failed">Scan failed or empty barcode</string>
+    <string name="desc_camera">Camera Image</string>
+    <string name="desc_history">History Image</string>
+    <string name="desc_wound_management">Wound Management Image</string>
+    <string name="desc_placeholder">Feature %d</string>
+
+    <string name="settings_title">System Settings</string>
+    <string name="settings_algo_params">📐 Algorithm Params</string>
+    <string name="settings_sticker_diameter">Green Ref. Sticker Diameter (mm)</string>
+    <string name="settings_default_hint">Default: 12</string>
+    <string name="settings_sticker_warning">※ Modifying this affects wound area accuracy</string>
+    <string name="settings_display_ops">👁️ Display &amp; Operations</string>
+    <string name="settings_default_display">Default Analysis Display</string>
+    <string name="settings_auto_save">Auto Save to Gallery</string>
+    <string name="settings_auto_save_desc">Sync to device Gallery after capture</string>
+
+    <string name="settings_low_end_mode">Low-End Mode (For &lt;= 4GB RAM)</string>
+    <string name="settings_low_end_mode_desc">Processes images sequentially to prevent crashes on older devices. Save time slightly increased.</string>
+
+    <string name="settings_data_backup">💾 Data Backup &amp; Export</string>
+    <string name="settings_export_desc">Export data to Download folder</string>
+    <string name="settings_export_zip">Full Backup (ZIP)</string>
+    <string name="settings_export_csv">Export Data Report (Excel/CSV)</string>
+    <string name="settings_about">ℹ️ About</string>
+    <string name="settings_version_info">Version Info</string>
+    <string name="settings_save_btn">Save Settings</string>
+    <string name="settings_language">🌐 System Language</string>
+    <string name="settings_change_language">Change</string>
+    <string name="settings_enter_size">Please enter sticker size</string>
+    <string name="settings_invalid_size">Please enter a valid size (0-100mm)</string>
+    <string name="settings_saved">Settings saved!</string>
+    <string name="settings_no_data_export">No medical records available to export</string>
+    <string name="settings_export_csv_title">Export Data Report</string>
+    <string name="settings_export_csv_message">About to compile all patients\' wound data and export as an Excel-readable CSV file.\n\nContinue?</string>
+    <string name="settings_exporting">Compiling data, please wait...</string>
+    <string name="settings_csv_headers">Date,ID,Location,Area(cm²)</string>
+    <string name="settings_export_file_error">Cannot create output file</string>
+    <string name="settings_export_success">Export successful! Saved to Download folder</string>
+    <string name="settings_export_complete_title">Export Complete</string>
+    <string name="settings_export_success_detail">File: %1$s\nLocation: Download folder\n\nYou can now open this file in Excel.</string>
+    <string name="settings_export_failed">Export failed: %s</string>
+    <string name="settings_export_zip_title">Export Data (ZIP)</string>
+    <string name="settings_export_zip_message">About to compress all records (photos, reports, area data) into a ZIP file and save to Downloads.\n\nContinue?</string>
+    <string name="settings_export_zipping">Zipping data, please wait...</string>
+    <string name="settings_backup_success">Backup successful! Saved to Downloads</string>
+
+    <string name="settings_report_language">Report Language</string>
+    <string name="settings_about_system">About System</string>
+    <string name="settings_current_version">Current Version</string>
+    <string name="lang_sys_default">System Default</string>
+    <string name="lang_zh">Traditional Chinese</string>
+    <string name="lang_en">English</string>
+
+    <string name="scan_barcode_prompt">Please scan patient Barcode / QR Code</string>
+    <string name="barcode_camera_failed">Camera startup failed: %s</string>
+    <string name="barcode_permission_denied">Camera permission required to scan QR Code</string>
+
+    <string name="camera_starting">Starting camera...</string>
+    <string name="camera_group_info">Photos will be saved to: %s</string>
+    <string name="camera_detected">✓ Green circle detected</string>
+    <string name="camera_not_detected">✗ Green circle not detected</string>
+    <string name="camera_taking_photo">📸 Taking photo...</string>
+    <string name="camera_photo_failed">❌ Photo failed</string>
+    <string name="camera_photo_failed_detail">Photo failed: %s</string>
+    <string name="camera_preview_with_marker">📷 Photo preview (Green marker detected)</string>
+    <string name="camera_preview">📷 Photo preview - Please choose</string>
+    <string name="camera_photo_preview_title">Photo Preview</string>
+    <string name="camera_photo_preview_message">Do you want to use this photo or retake?</string>
+    <string name="camera_photo_saved">✅ Photo saved - Ready to analyze</string>
+    <string name="camera_photo_saved_short">Photo saved</string>
+    <string name="camera_save_failed">Save failed: %s</string>
+    <string name="camera_detecting">🔍 Camera ready, detecting...</string>
+    <string name="camera_ready">📷 Camera ready</string>
+    <string name="camera_startup_failed">❌ Camera startup failed</string>
+    <string name="camera_startup_failed_short">Camera startup failed</string>
+    <string name="camera_green_marker">✓ Green Marker</string>
+    <string name="detection_status_not_detected">Green circle not detected</string>
+    <string name="capture_button">Capture</string>
+    <string name="analyze_button">Analyze</string>
+    <string name="detection_overlay_desc">Green circle detection overlay</string>
+    <string name="preview_image_desc">Photo preview</string>
+
+    <string name="analysis_initializing">Initializing analysis...</string>
+    <string name="analysis_initializing_short">Initializing...</string>
+    <string name="analysis_progress_zero">0%</string>
+    <string name="analysis_display_tissue">Display Tissue: </string>
+    <string name="analysis_analyzing">Analyzing %s</string>
+    <string name="analysis_detecting_marker">Detecting green marker ( %1$.1fmm)...</string>
+    <string name="analysis_using_camera_marker">Using camera detected green marker (%1$.1f mm)...</string>
+    <string name="analysis_recounting_marker_pixels">Accurately counting marker pixels...</string>
+    <string name="analysis_marker_detected">✓ Green marker detected (%1$.1f mm calibrated)</string>
+    <string name="analysis_marker_calibration_failed">⚠ Marker detected but calibration failed</string>
+    <string name="analysis_marker_not_detected">⚠ Green marker not detected (%1$.1f mm), showing relative area</string>
+    <string name="manual_mark_green_circle">🎯 Mark Green Circle (%1$.1f mm)</string>
+    <string name="manual_mark_instruction">Please tap the center of the green circular marker</string>
+    <string name="manual_mark_success">✓ Mark successful, re-analyzing...</string>
+    <string name="analysis_preparing">Preparing multi-model inference...</string>
+    <string name="analysis_inference_failed">Multi-model inference failed</string>
+    <string name="analysis_failed">Analysis failed: %s</string>
+    <string name="analysis_init_success">System initialized successfully</string>
+    <string name="analysis_init_failed">System initialization failed</string>
+    <string name="analysis_init_timeout">Initialization timeout, please retry</string>
+    <string name="analysis_image_load_failed">Image load failed</string>
+    <string name="analysis_select_group">Select group to save to</string>
+    <string name="analysis_create_new_group">Create new group...</string>
+    <string name="analysis_create_group_title">Create New Analysis Group</string>
+    <string name="analysis_group_name_hint">e.g., John - Leg Wound</string>
+    <string name="analysis_group_location_hint">e.g., Left Leg Knee</string>
+    <string name="analysis_create_and_save">Create and Save</string>
+    <string name="analysis_enter_group_name">Please enter group name</string>
+    <string name="analysis_group_created">Analysis group created: %s</string>
+    <string name="analysis_saved_to_group">Results saved to group: %s</string>
+    <string name="analysis_save_success_title">Save Successful</string>
+    <string name="analysis_save_success_message">Results saved to \"%s\"\nView history?</string>
+    <string name="analysis_continue">Continue Camera</string>
+    <string name="analysis_save_failed">Save failed: %s</string>
+    <string name="analysis_save_failed_log">Failed to save results</string>
+    <string name="analysis_view">View</string>
+    <string name="analysis_display_overlay">Color Overlay</string>
+    <string name="analysis_display_grayscale">Grayscale</string>
+    <string name="analysis_display_original">Original</string>
+    <string name="analysis_display_length">Length Annotation</string>
+    <string name="analysis_showing_overlay">Showing color overlay</string>
+    <string name="analysis_showing_grayscale">Showing grayscale map</string>
+    <string name="analysis_showing_original">Showing original photo</string>
+    <string name="analysis_showing_length">Showing length annotation</string>
+    <string name="analysis_complete">Analysis complete - Health score: %.1f/100</string>
+    <string name="analysis_image">Analysis Image</string>
+    <string name="analysis_waiting">Waiting for analysis...</string>
+    <string name="analysis_display_mode">Display Mode: </string>
+    <string name="analysis_save_to_group">Save to Group</string>
+    <string name="analysis_all_tissues">All Tissues</string>
+    <string name="analysis_input_barcode">Please enter Patient ID</string>
+    <string name="analysis_barcode_hint">Patient ID</string>
+    <string name="analysis_select_wound_location_id">Select Wound Location (ID: %s)</string>
+    <string name="analysis_add_new_wound_location">➕ Add New Wound Location</string>
+    <string name="analysis_uncalibrated">Uncalibrated</string>
+    <string name="analysis_wound_bed_area">Wound Bed Area</string>
+    <string name="analysis_save_success_toast">Saved Successfully!</string>
+    <string name="analysis_saved_to_id_location">Saved to: ID: %1$s - %2$s</string>
+    <string name="analysis_continue_same_patient">Continue (Same Patient)</string>
+    <string name="analysis_view_details">View Details</string>
+    <string name="analysis_shoot_next_patient">Next Patient</string>
+    <string name="analysis_unnamed">Unnamed</string>
+    <string name="analysis_unnamed_group">Unnamed Group</string>
+    <string name="analysis_ref_marker_calibrated">✓ Ref. Marker (Ø%.1f mm)</string>
+    <string name="analysis_ref_marker">✓ Ref. Marker</string>
+    <string name="analysis_ratio_100_base">  Ratio: 100% (Base Area)</string>
+    <string name="analysis_click_green_center">Please tap the center of the green circle</string>
+    <string name="analysis_complete_toast">Analysis Complete!</string>
+    
+    <string name="analysis_generating_image">Generating image for Low-End Mode, please wait...</string>
+
+    <string name="analyzer_stable">✓ Detection Stable</string>
+    <string name="analyzer_detected">✓ Green Circle Detected</string>
+    <string name="analyzer_detecting">⚡ Detecting...</string>
+    <string name="analyzer_not_detected">✗ Green Circle Not Detected</string>
+    <string name="analyzer_no_valid_circle">No valid green circle detected</string>
+    <string name="analyzer_found_marker">Green marker detected (%1$.1f mm)</string>
+    <string name="analyzer_error">Detection error: %s</string>
+    <string name="calib_report_title">=== Calibration Report ===</string>
+    <string name="calib_std_diameter">Std. Diameter: %s mm</string>
+    <string name="calib_detected_radius">Detected Radius: %d px</string>
+    <string name="calib_image_size">Image Size: %1$dx%2$d</string>
+    <string name="calib_ratio_px_mm">Ratio: %s px/mm</string>
+    <string name="calib_ratio_mm_px">Ratio: %s mm/px</string>
+    <string name="calib_1cm2_px">1cm² = %d px</string>
+    <string name="calib_valid">Calibration valid, ready to measure</string>
+    <string name="calib_invalid_recalib">Recommend recalibration or adjusting distance</string>
+    <string name="calib_ratio_abnormal">Abnormal Ratio: %s px/mm</string>
+    <string name="calib_radius_abnormal">Abnormal Radius: %d px</string>
+    <string name="recom_no_marker">⚠️ No green marker detected, cannot calculate actual size</string>
+    <string name="recom_put_marker">💡 Tip: Place a green circular sticker near the wound for precise measurement</string>
+    <string name="recom_necrotic_high">⚠️ High necrosis ratio (%d%%), debridement recommended</string>
+    <string name="recom_necrotic_med">⚡ Necrosis present (%d%%), continuous monitoring needed</string>
+    <string name="recom_slough_high">⚠️ High slough ratio (%d%%), debridement recommended</string>
+    <string name="recom_granulation_high">✓ Good granulation (%d%%), healing progressing well</string>
+    <string name="recom_granulation_low">💡 Low granulation (%d%%), may need growth promotion</string>
+    <string name="recom_epi_high">✓ Good epithelialization progress (%d%%)</string>
+
+    <string name="report_title">=== Multi-Model Wound Analysis Report ===</string>
+    <string name="report_analysis_time">Analysis Time: %s</string>
+    <string name="report_group">Group: %s</string>
+    <string name="report_location">Location: %s</string>
+    <string name="report_calibration_info">📏 Calibration Info:</string>
+    <string name="report_marker_detected">  ✓ Green marker detected (%1$.1f mm)</string>
+    <string name="report_reference_diameter">  ✓ Reference diameter: %1$.1f mm (%1$.1f mm)</string>
+    <string name="report_calibration_factor">  ✓ Calibration factor: %s cm²</string>
+    <string name="report_reference_pixel_diameter">  ✓ Reference pixel diameter: %s px</string>
+    <string name="report_circularity">  ✓ Circularity: %s%%</string>
+    <string name="report_max_length">  Max Length: %s cm</string>
+    <string name="report_no_marker">⚠ No marker detected, unable to calculate actual area</string>
+    <string name="report_tissue_distribution">Tissue Distribution Analysis:</string>
+    <string name="report_pixel_count">  Pixel count: %d</string>
+    <string name="report_actual_area">  Actual area: %s</string>
+    <string name="report_relative_area">  Relative area: %s units²</string>
+    <string name="report_percentage">  Percentage: %s%%</string>
+    <string name="report_overall_statistics">Overall Statistics:</string>
+    <string name="report_total_pixels">• Total pixels: %d</string>
+    <string name="report_total_wound_area">• Total wound area: %s</string>
+    <string name="report_tissue_per_cm2">Tissue distribution per cm²:</string>
+    <string name="report_health_score">• Health score: %s/100</string>
+    <string name="report_processing_time">• Processing time: %d ms</string>
+    <string name="report_assessment_result">Assessment Result:</string>
+    <string name="report_excellent_healing">✓ Wound healing is in excellent condition</string>
+    <string name="report_recommendation_maintain">Recommendation: Continue current care regimen</string>
+    <string name="report_normal_healing">○ Wound healing is progressing normally</string>
+    <string name="report_recommendation_monitor">Recommendation: Monitor closely and keep clean</string>
+    <string name="report_needs_attention">△ Wound requires enhanced care</string>
+    <string name="report_recommendation_consult">Recommendation: Consider consulting a medical professional</string>
+    <string name="report_serious_attention">⚠ Wound condition requires attention</string>
+    <string name="report_recommendation_urgent">Recommendation: Please consult a medical professional as soon as possible</string>
+    <string name="report_note_calibrated">Note: Area calculations based on green marker calibration</string>
+    <string name="report_note_uncalibrated">Note: Not calibrated, showing relative area values</string>
+    <string name="tissue_wound_area">Wound Area</string>
+    <string name="tissue_granulation">Granulation</string>
+    <string name="tissue_slough">Slough</string>
+    <string name="tissue_necrosis">Necrosis</string>
+    <string name="tissue_epithelial">Epithelialization</string>
+    <string name="tissue_tendon">Tendon</string>
+    <string name="tissue_adhesive">Adhesive Tissue</string>
+    <string name="trend_max_length">Max Length</string>
+    <string name="detail_max_length">Max Length: %.2f cm</string>
+    <string name="detail_chart_max_length_trend">Max Length Trend</string>
+
+    <string name="history_title">Photo History</string>
+    <string name="history_click_to_delete">Tap images to delete</string>
+    <string name="history_finish_delete">Finish Deleting</string>
+    <string name="history_delete_images">Delete Mode</string>
+    <string name="history_select_gallery">Import from Gallery</string> 
+    <string name="history_image_selection">Image Selection</string>
+    <string name="history_use_image_question">Do you want to use this image for analysis?</string>
+    <string name="history_image_copied">Image copied to app directory</string>
+    <string name="history_copy_failed">Copy failed: %s</string>
+    <string name="history_select_from_gallery">Select from Gallery</string>
+    <string name="history_no_records">No photo records yet</string>
+
+    <string name="history_analysis_title">Patient Records</string>
+    <string name="history_analysis_search_hint">Search Name, Location or ID</string> 
+    <string name="history_analysis_add_group">+ New Record</string>
+    <string name="history_analysis_add_description">Create specialized analysis groups for different patients</string>
+    <string name="history_analysis_enter_name">Please enter group name</string>
+    <string name="history_analysis_duplicate_name">A group with the same name already exists</string>
+    <string name="history_analysis_group_created">Analysis group created: %s</string>
+    <string name="history_analysis_generating_pdf">Generating PDF report...</string>
+    <string name="history_analysis_pdf_generated">PDF report generated</string>
+    <string name="history_analysis_pdf_failed">PDF generation failed</string>
+    <string name="history_analysis_error">Error: %s</string>
+    <string name="history_analysis_pdf_filename">Wound_Analysis_Report_%s_%s.pdf</string>
+    <string name="history_analysis_pdf_title">Wound Analysis Report</string>
+    <string name="history_pdf_title">Wound Analysis Report</string>
+    <string name="history_analysis_manage_groups">Manage your wound tracking groups</string>
+    <string name="history_analysis_your_groups">Your Analysis Groups</string>
+    <string name="history_analysis_no_groups">No records yet. Please create one to start tracking.</string>
+    <string name="history_analysis_delete_confirm_title">Delete Confirmation</string>
+    <string name="history_analysis_delete_confirm_message">Are you sure you want to delete group \"%s\"?\nThis will delete all analysis records in it.</string>
+    <string name="history_analysis_group_deleted">Group deleted: %s</string>
+    <string name="history_analysis_location">Location: %s</string>
+    <string name="history_analysis_location_unspecified">Unspecified</string>
+    <string name="history_analysis_created_at">Created: %s</string>
+    <string name="history_analysis_record_count">Records: %d</string>
+    <string name="history_analysis_no_records">No analysis records</string>
+    <string name="history_analysis_no_records_to_export">No analysis records in group to export</string>
+    <string name="history_analysis_cannot_share_pdf">Unable to share PDF: %s</string>
+    <string name="history_scan_success">Scan successful: %s</string>
+    <string name="history_search_not_found">No matching medical records found</string>
+    <string name="history_patient_count">Total Patients: %d</string>
+    <string name="history_patient_count_placeholder">Total Patients: 0</string>
+    <string name="history_delete_confirm_msg">Are you sure you want to delete ID %s?</string>
+    <string name="history_delete_success">Group deleted</string>
+    <string name="history_pdf_patient_id">ID: %s</string>
+    <string name="history_pdf_location">Wound Location: %s</string>
+    <string name="history_pdf_created">Created: %s</string>
+    <string name="history_pdf_record_count">Analysis Records: %d</string>
+    <string name="history_pdf_first_record">First Analysis: %s</string>
+    <string name="history_pdf_last_record">Last Analysis: %s</string>
+    <string name="history_pdf_gen_time">Report Generated: %s</string>
+    <string name="history_pdf_app_gen">Generated by iHealing Future App</string>
+    <string name="history_pdf_page_record">Analysis Record %1$d / %2$d</string>
+    <string name="history_pdf_analysis_time">Analysis Time: %s</string>
+    <string name="history_pdf_original_pic">Original Photo</string>
+    <string name="history_pdf_mask_pic">Tissue Analysis Map</string>
+    <string name="history_pdf_page_num">Page %d</string>
+    <string name="history_pdf_report_num">Analysis Report %1$d / %2$d</string>
+    <string name="history_pdf_trend_title">Wound Healing Trend Analysis</string>
+    <string name="history_pdf_trend_summary">Statistical Summary:</string>
+    <string name="history_pdf_trend_duration">• Tracking duration: %d days</string>
+    <string name="history_pdf_trend_initial">• Initial area: %.2f cm²</string>
+    <string name="history_pdf_trend_current">• Current area: %.2f cm²</string>
+    <string name="history_pdf_trend_change">• Area change: %1$s%2$.2f cm² (%3$s%4$.1f%%)</string>
+    <string name="history_pdf_trend_eval">Assessment: %s</string>
+    <string name="history_pdf_trend_excellent">✓ Wound significantly smaller, excellent healing</string>
+    <string name="history_pdf_trend_good">✓ Wound gradually shrinking, continuing to improve</string>
+    <string name="history_pdf_trend_stable">→ Wound area stable, continuous monitoring recommended</string>
+    <string name="history_pdf_trend_bad">⚠ Wound area increased, medical consultation recommended</string>
+    <string name="history_share_subject">Wound Analysis Report - %s</string>
+    <string name="history_share_text">This is a wound analysis report generated by the iHealing Future App</string>
+    <string name="history_list_barcode">Record ID: %s</string>
+    <string name="history_list_location">Location: %s</string>
+    <string name="history_list_created">Created: %s</string>  
+    <string name="history_list_records">Analysis Records: %d</string>
+
+    <string name="wound_detail_invalid_group">Invalid group ID</string>
+    <string name="wound_detail_title">Records - %s</string>
+    <string name="wound_detail_need_two_records">At least 2 records are required for comparison</string>
+    <string name="wound_detail_select_compare">Select Records to Compare</string>
+    <string name="wound_detail_select_different">Please select different records to compare</string>
+    <string name="wound_detail_compare_title">Comparison Results</string>
+    <string name="wound_detail_export_report">Export PDF</string> 
+    <string name="wound_detail_export_developing">Export feature under development</string>
+    <string name="wound_detail_location">Location: %s</string>
+    <string name="wound_detail_location_unspecified">Unspecified</string>
+    <string name="wound_detail_created_at">Created: %s</string>
+    <string name="wound_detail_no_data">No data to display</string>
+    <string name="wound_detail_size_trend">Wound Size Trend - %s</string>
+    <string name="wound_detail_take_photo">Analyze Photo</string>
+    <string name="wound_detail_area_label">Area (cm²)</string>
+    <string name="wound_detail_trend_info">Timeline shows area change trend</string>
+    <string name="wound_detail_delete_confirm_title">Delete Confirmation</string>
+    <string name="wound_detail_delete_confirm_message">Delete this analysis record?</string>
+    <string name="wound_detail_record_deleted">Analysis record deleted</string>
+    <string name="wound_detail_delete_failed">Delete failed: %s</string>
+    <string name="wound_detail_analysis_detail">Analysis Details</string>
+    <string name="wound_detail_view_original">View Original</string>
+    <string name="wound_detail_no_app_for_image">No app found to open image</string>
+    <string name="wound_detail_image_open_failed">Failed to open image: %s</string>
+    <string name="wound_detail_area">Area: %.2f cm²</string>
+    <string name="wound_detail_analysis_complete">Analysis Complete</string>
+    <string name="wound_detail_analysis_records">Analysis Records</string>
+    <string name="wound_detail_click_to_delete">Tap records to delete</string>
+    <string name="wound_detail_finish_delete">Finish Deleting</string>
+    <string name="wound_detail_delete_records">Delete Records</string>
+    <string name="wound_detail_no_records">This group has no records yet.\n\nAnalyze from \"History\"\nand save here.</string>
+    <string name="wound_detail_group_name">Patient Name</string>
+    <string name="wound_detail_group_location_default">Wound Location</string>
+    <string name="wound_detail_group_created_default">Created: 2023/01/01</string>
+    <string name="wound_detail_trend_chart">Trend</string>
+    <string name="wound_detail_compare">Compare</string>
+    <string name="wound_detail_pie_chart">Tissue Pie Chart</string>
+    <string name="wound_detail_creation_date">Created: %s</string>
+    <string name="wound_detail_delete_title">Delete Confirmation</string> 
+    <string name="wound_detail_delete_message">Are you sure you want to delete this group and all its records? This cannot be undone.</string> 
+    <string name="wound_detail_delete_success">Group deleted successfully</string> 
+    <string name="wound_detail_chart_not_enough_data">Insufficient data for trend chart</string> 
+    <string name="wound_detail_no_records_export">No records available to export</string> 
+    <string name="wound_detail_generating_pdf">Generating PDF Report...</string> 
+    <string name="wound_detail_pdf_title">Diabetic Wound Analysis Report</string> 
+    <string name="wound_detail_record_count">Total Analysis Records: %d</string> 
+    <string name="wound_detail_export_time">Report Generated: %s</string> 
+    <string name="wound_detail_analysis_time">Analysis Time: %s</string> 
+    <string name="wound_detail_pdf_success">PDF saved to: %s</string> 
+    <string name="wound_detail_share_report">Share Report</string> 
+    <string name="wound_detail_pdf_failed">Report generation failed: %s</string> 
+    <string name="wound_detail_permission_denied">Permission required to export</string> 
+    <string name="wound_detail_read_error">Unable to read report</string> 
+    <string name="wound_detail_not_found">Group data not found</string>
+    <string name="wound_detail_invalid_id">Invalid Group ID</string> 
+    <string name="wound_detail_no_data_to_show">No analysis data to display</string>
+    <string name="wound_detail_no_area_data">Cannot extract wound area from report.</string>
+    <string name="wound_detail_click_to_delete_record">Tap to delete</string>
+    <string name="wound_detail_no_app_found">No app found to open image</string>
+
+    <string name="trend_assessment_increasing">📈 Trend: Wound area increasing\n💡 Tip: Please consult a doctor as soon as possible.</string>
+    <string name="trend_assessment_stable">➡️ Trend: Wound area stable\n💡 Tip: Consult your doctor to evaluate if dressing change is needed.</string>
+    <string name="trend_assessment_decreasing">📉 Trend: Wound area decreasing\n💡 Tip: Wound is improving, continue current care regimen.</string>
+    <string name="trend_assessment_insufficient">📊 Insufficient data, requires at least 2 records to assess trend.</string>
+
+    <string name="image_delete_confirm_title">Delete Confirmation</string>
+    <string name="image_delete_confirm_message">Are you sure you want to delete this image?</string>
+    <string name="image_delete_success">Image deleted</string>
+    <string name="image_delete_failed">Failed to delete image</string>
+    <string name="image_analyzing">Analyzing image...</string>
+    <string name="image_analysis_failed">Failed to start analysis: %s</string>
+
+    <string name="dialog_comparison_title">Select Comparison Records</string>
+    <string name="dialog_comparison_hint">Select two records from different times to compare wound changes.</string>
+    <string name="dialog_comparison_first">Baseline Record (Older)</string>
+    <string name="dialog_comparison_second">Current Record (Newer)</string>
+    <string name="dialog_comparison_vs">VS</string>
+    <string name="dialog_comparison_result_title">Before &amp; After Comparison</string>
+    <string name="dialog_comparison_result_visual">Visual Comparison</string>
+    <string name="dialog_comparison_result_baseline">Baseline (Before)</string>
+    <string name="dialog_comparison_result_current">Current (After)</string>
+    <string name="dialog_comparison_result_data">Detailed Data Analysis</string>
+    <string name="dialog_comparison_result_hint">Tip: Screenshot this or tap \"Export PDF\"</string>
+
+    <string name="dialog_analysis_title">Analysis Report</string>
+    <string name="dialog_analysis_loading">Loading report...</string>
+
+    <string name="dialog_chart_title">Healing Trend</string>
+    <string name="dialog_chart_note">X: Analysis Count / Y: Area(cm²)</string>
+    <string name="dialog_chart_legend">Wound Area (cm²)</string>
+    <string name="dialog_chart_trend_good">Wound decreased by %d%%, healing well.</string>
+    <string name="dialog_chart_trend_bad">Wound increased by %d%%, monitor for infection.</string>
+    <string name="dialog_chart_trend_stable">No significant area change.</string>
+
+    <string name="dialog_add_group_name_hint">Patient Name / Group Name</string>
+    <string name="dialog_add_group_location_hint">Wound Location (e.g., Left foot)</string>
+
+    <string name="item_record_ratio">Segmentation Ratio: %s</string>
+    <string name="item_record_view_report">Tap to view full report</string>
+    <string name="item_record_area">Area: %.2f cm²</string> 
+    
+    <string name="select_record">Select Record:</string>
+
+    <string name="detail_no_data_label">No data</string>
+    <string name="detail_pie_no_data">Unable to extract tissue data</string>
+    <string name="detail_pie_center">Tissue Distribution</string>
+    
+    <string name="detail_pie_main_tissue">Main tissue: %1$s (%2$.1f%%)\n</string>
+    
+    <string name="detail_pie_warn_necrosis">⚠️ High necrosis ratio, debridement recommended.</string>
+    <string name="detail_pie_good_healing">✓ Healing tissues dominant, good condition.</string>
+    <string name="detail_pie_warn_slough">⚠️ Slough present, monitor for infection.</string>
+    <string name="detail_pie_monitor">Continue monitoring tissue changes.</string>
+    <string name="detail_edit_barcode">Edit Patient ID</string>
+    <string name="detail_edit_location">Edit Wound Location</string>
+    <string name="detail_edit_success">Updated successfully</string>
+    <string name="detail_edit_failed">Save failed: %s</string>
+    <string name="detail_chart_cannot_extract">Cannot extract data</string>
+    <string name="detail_chart_y_axis">%s Area (cm²)</string>
+    <string name="detail_chart_y_axis_length">%s (cm)</string>
+    <string name="detail_chart_initial_current_dynamic">%1$s: Initial %2$.2f %4$s -> Current %3$.2f %4$s\n</string>
+    <string name="detail_chart_shrink">Decreased by %d%%, healing well.</string>
+    <string name="detail_chart_expand">Increased by %d%%, monitor for infection.</string>
+    <string name="detail_chart_no_change">No significant area change.</string>
+    <string name="detail_chart_increase">Area increased %.2f cm² (%d%%)</string>
+    <string name="detail_chart_decrease">Area decreased %.2f cm² (%d%%)</string>
+    <string name="detail_compare_time_error">Baseline record cannot be newer than comparison record!</string>
+    <string name="detail_compare_same_error">Please select two different records.</string>
+    <string name="detail_compare_invalid">Unable to get valid area data for comparison.</string>
+    <string name="detail_compare_diff_title">Area Change: %1$.2f cm² -> %2$.2f cm²\n</string>
+    <string name="detail_compare_shrink">Decreased: %.2f cm² (Improved)</string>
+    <string name="detail_compare_expand">Increased: %.2f cm² (Attention)</string>
+    <string name="detail_record_unknown_id">Unknown ID</string>
+    <string name="detail_record_unknown_loc">Unknown location</string>
+    <string name="detail_record_barcode">ID: %s</string>
+    <string name="detail_record_location">Location: %s</string>
+    <string name="detail_export_pic_fail">Failed to load image</string>
+    <string name="detail_img_not_found">Image type not found</string>
+    <string name="detail_record_area">Area: %.2f cm²</string>
+    <string name="detail_record_view">View Analysis Report</string>
+    <string name="detail_record_delete_msg">Are you sure you want to delete this analysis record?</string>
+    <string name="detail_delete_title">Delete Confirmation</string>
+    <string name="detail_delete_failed">Delete failed</string>
+    <string name="settings_check_update">Check for Updates</string>
+    <string name="update_checking">Checking for latest version...</string>
+    <string name="update_already_latest">Already on the latest version (%s)</string>
+    <string name="update_found_title">New Version Available!</string>
+    <string name="update_downloading">Downloading update...</string>
+    <string name="update_download_success">Download complete, preparing to install</string>
+    <string name="update_download_failed">Download failed: %s</string>
+    <string name="update_check_failed">Update check failed: %s</string>
+    <string name="settings_tuning_title">Marker Detection Tuning</string>
+    <string name="settings_color_tolerance">Color Tolerance (1=Strict, 5=Lenient)</string>
+    <string name="settings_color_tolerance_desc">Default is 3. Increase to 5 if shadows/reflections cause detection failure. Decrease to 1 if green background objects are mistakenly detected.</string>
+    <string name="settings_search_area">Tap Search Area</string>
+    <string name="settings_search_area_desc">Adjusts the required tapping accuracy. Set to Large if it\'s hard to tap the exact center.</string>
+    
+    <string-array name="settings_search_area_options">
+        <item>Small (Requires precise tapping, fastest)</item>
+        <item>Medium (Default balance)</item>
+        <item>Large (Lenient tapping, wider scan area)</item>
+    </string-array>
+
+    <string-array name="settings_display_modes">
+        <item>Overlay Map</item>
+        <item>Original Photo</item>
+        <item>Grayscale Map</item>
+        <item>Length Annotation</item>
+    </string-array>
+    <string-array name="detail_display_modes">
+        <item>Color Overlay</item>
+        <item>Grayscale Mask</item>
+        <item>Original Photo</item>
+        <item>Length Annotation</item>
+        <item>Tissue Grid</item>
+    </string-array>
+
+    <string name="analysis_time_taken">Analysis complete. Time taken: %d ms</string>
+    <string name="analysis_saving_report">Saving photos and generating report...</string>
+    <string name="error_out_of_memory">Out of Memory (OOM)</string>
+
+    <string name="update_found_msg">Latest Version: %1$s\nCurrent Version: %2$s\nSize: %3$s\n\n【Release Notes】\n%4$s\n\nDownload and install now?</string>
+    <string name="update_unknown_size">Unknown size</string>
+
+    <string name="btn_view">View</string>
+
+    <string name="export_csv_start">Starting CSV export in background, please wait...</string>
+    <string name="export_csv_success">CSV exported successfully! Saved to Download folder.</string>
+    <string name="export_csv_failed">CSV export failed: %s</string>
+    <string name="export_zip_start">Starting ZIP backup in background...\n(Contains many photos, you can leave this screen, will notify when done)</string>
+    <string name="export_no_data">No data available to export</string>
+    <string name="export_zip_success">ZIP packed successfully! Saved to Download folder.</string>
+    <string name="export_zip_failed">ZIP packing failed: %s</string>
+    <string name="export_share_report">Share Report</string>
+
+    <string name="update_download_started">Update downloading in background!\nYou can leave this screen. Please pull down the notification bar to install when finished.</string>
+    <string name="update_download_start_failed">Failed to start download: %s</string>
+    <string name="update_download_sys_failed">System download failed, error code: %s</string>
+    <string name="update_download_file_missing">Download process finished, but installation file not found</string>
+    
+    <string name="analysis_auto_searching_marker">Auto-searching for green marker...</string>
+    <string name="analysis_manual_remark">Remark Manually</string>
+    <string name="analysis_invalid_data">Invalid analysis data</string>
+    <string name="analysis_image_gen_failed">Failed to generate image: %s</string>
+
+    <string name="settings_unsaved_changes">You have unsaved changes. Do you want to save before exiting?</string>
+    <string name="settings_save_and_exit">Save and Exit</string>
+    <string name="settings_exit_directly">Exit Without Saving</string>
+    <string name="update_notification_title">%s Update</string>
+    <string name="update_notification_desc">Downloading latest version v%s...</string>
+    <string name="update_auto_install_failed">Auto-install failed. Please pull down the notification bar to install.</string>
+
+    <string name="detail_chart_new_data">\nNew analysis data added, please continue monitoring.</string>
+    <string name="detail_chart_warning_new_tissue">\nWarning: New tissue of this type has appeared!</string>
+    <string name="detail_chart_good_no_tissue">\nGood condition: No tissue of this type currently.</string>
+
+    <string name="error_detect_failed">Detection failed</string>
+    <string name="error_analysis_failed">Analysis failed</string>
+    <string name="error_invalid_analysis_data">Invalid analysis data</string>
+    <string name="error_save_failed">Save failed</string>
+    <string name="error_manual_mark_failed">Manual mark calibration failed</string>
+
+    <string name="update_ready_message">The update file has been downloaded in the background. Install now?</string>
+    <string name="update_install_now">Install Now</string>
+    <string name="update_install_later">Later</string>
+    <string name="update_hide_to_bg">Hide to Background</string>
+    <string name="export_csv_loading">Generating CSV, please wait...</string>
+    <string name="export_zip_loading">Zipping files, please wait...</string>
+
+</resources>

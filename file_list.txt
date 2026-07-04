@@ -1,0 +1,1685 @@
+目錄結構列表
+根目錄: E:\topics_diabetes
+掃描時間: 2026-01-27 03:34:55
+============================================================
+
+topics_diabetes/
+├── .git/
+│   ├── COMMIT_EDITMSG (15.00 B)
+│   ├── HEAD (21.00 B)
+│   ├── config (302.00 B)
+│   ├── description (73.00 B)
+│   ├── hooks/
+│   │   ├── applypatch-msg.sample (478.00 B)
+│   │   ├── commit-msg.sample (896.00 B)
+│   │   ├── fsmonitor-watchman.sample (4.62 KB)
+│   │   ├── post-update.sample (189.00 B)
+│   │   ├── pre-applypatch.sample (424.00 B)
+│   │   ├── pre-commit.sample (1.61 KB)
+│   │   ├── pre-merge-commit.sample (416.00 B)
+│   │   ├── pre-push.sample (1.34 KB)
+│   │   ├── pre-rebase.sample (4.78 KB)
+│   │   ├── pre-receive.sample (544.00 B)
+│   │   ├── prepare-commit-msg.sample (1.46 KB)
+│   │   ├── push-to-checkout.sample (2.72 KB)
+│   │   ├── sendemail-validate.sample (2.25 KB)
+│   │   ├── update.sample (3.56 KB)
+│   ├── index (13.44 KB)
+│   ├── info/
+│   │   ├── exclude (240.00 B)
+│   ├── logs/
+│   │   ├── HEAD (547.00 B)
+│   │   ├── refs/
+│   │   │   ├── heads/
+│   │   │   │   ├── main (358.00 B)
+│   │   │   ├── remotes/
+│   │   │   │   ├── origin/
+│   │   │   │   │   ├── main (151.00 B)
+│   ├── objects/
+│   │   ├── 03/
+│   │   │   ├── cc485bdf59d72863a116f2ae2504b5fc1b9e5f (1.03 KB)
+│   │   ├── 07/
+│   │   │   ├── 0fc5ce19f278b3b60483c166befeda1e3343b7 (165.00 B)
+│   │   │   ├── 326978c4651ccd6779dd5bdbbe31c699a42962 (49.00 B)
+│   │   │   ├── 615786dd22a6c2df1ebd0b3a53fcd204d49d6c (92.00 B)
+│   │   │   ├── d5da9cbf141911847041df5d7b87f0dd5ef9d4 (460.00 B)
+│   │   ├── 08/
+│   │   │   ├── 43581b32f92bd642da7c269e93c4ab486e2c46 (166.00 B)
+│   │   ├── 0a/
+│   │   │   ├── cca0036e043a289b4581a85192d65786916c4a (2.04 KB)
+│   │   ├── 0c/
+│   │   │   ├── 07e6ad5a4c0904f3d8f9fffe68cc544911b867 (871.00 B)
+│   │   ├── 0d/
+│   │   │   ├── a285227c4f111fde1c6e7cf37903479bea0105 (818.00 B)
+│   │   │   ├── cf74598bd34325c0ef09108b49c34ed48b5596 (328.00 B)
+│   │   ├── 10/
+│   │   │   ├── 7acd32c4e687021ef32db511e8a206129b88ec (1.20 KB)
+│   │   │   ├── a99e6689380078e3f8c4ac7e32432944fc0872 (57.00 B)
+│   │   ├── 12/
+│   │   │   ├── 17e928894cecf247fd980964e5e9f7fad16e4e (92.00 B)
+│   │   ├── 13/
+│   │   │   ├── 0b4217295b5012bd4b75b398a80e730c06cfed (49.00 B)
+│   │   ├── 14/
+│   │   │   ├── 8fdd24698a6ae9b41f18580d275d56cff2db36 (145.00 B)
+│   │   ├── 15/
+│   │   │   ├── 1b59185d8728115e7f5a730a1e6dc804eaff02 (1.46 KB)
+│   │   │   ├── 2713685af78e6ddd99f7f1dbe28ac4ed24bd0b (12.25 KB)
+│   │   ├── 16/
+│   │   │   ├── 660f1d80a1f5cde389ecce783051eb8f68223d (308.00 B)
+│   │   │   ├── a35399ca232dc0cf76f3035f68d15d597616b2 (108.00 B)
+│   │   ├── 17/
+│   │   │   ├── d9552b4bcfc9f7a1ac85ca8577d7b366357851 (3.72 KB)
+│   │   ├── 19/
+│   │   │   ├── 71e82d9cdf7ba28c4a9b6fb44f9041cb2576c1 (46.00 B)
+│   │   ├── 1b/
+│   │   │   ├── 9a6956b3acdc11f40ce2bb3f6efbd845cc243f (3.85 KB)
+│   │   ├── 1d/
+│   │   │   ├── fa5a4168c1fe5532882eb22075232c5e988e8c (2.28 KB)
+│   │   ├── 20/
+│   │   │   ├── e2a01520742aff4ec9ce578ed4fe5f3a76fe77 (738.00 B)
+│   │   ├── 22/
+│   │   │   ├── 688bf2296cc326532feabf1ca8f87d7b1351ec (7.36 MB)
+│   │   │   ├── a532f709571edebd42eda214cda0f00a31815d (251.00 B)
+│   │   ├── 26/
+│   │   │   ├── 88678c823f20da47b22bc5bce1203c433536c1 (937.00 B)
+│   │   │   ├── d33521af10bcc7fd8cea344038eaaeb78d0ef5 (63.00 B)
+│   │   ├── 28/
+│   │   │   ├── d4b77f9f036a47549d47db79c16788749dca10 (2.84 KB)
+│   │   ├── 2b/
+│   │   │   ├── 068d11462a4b96669193de13a711a3a36220a0 (677.00 B)
+│   │   ├── 2f/
+│   │   │   ├── caa44f4a2310d6b1d51d5e0efd3e331b716e9c (49.49 KB)
+│   │   ├── 30/
+│   │   │   ├── 00d04fc3ee8b2c19001b01a0518af6e3c11895 (828.00 B)
+│   │   │   ├── 7d282ecbd01fd4d1499d14b8a0177fd873d085 (71.00 B)
+│   │   │   ├── f7a12c625d3ee07e5bb4bee06023330163d51d (9.82 KB)
+│   │   ├── 35/
+│   │   │   ├── a791d04128076d0c3682dfee2ad7cf01ff47fd (7.74 KB)
+│   │   ├── 38/
+│   │   │   ├── c3ee2e68158d0471ddbb68c701e2c41a0c9b4b (947.00 B)
+│   │   ├── 3b/
+│   │   │   ├── 57e905dca43ef31839c3bd0d614431089944cc (690.00 B)
+│   │   ├── 3c/
+│   │   │   ├── 48ba71d6ff2ff8ba9d6a23c04e7653341d79df (3.65 KB)
+│   │   ├── 3e/
+│   │   │   ├── 46b20df4506c34a80b2d990bfe0805df377cca (534.00 B)
+│   │   ├── 40/
+│   │   │   ├── c0e7c5801546e867b51a4c4bab73fdc538f353 (783.00 B)
+│   │   ├── 42/
+│   │   │   ├── 022c214b8c47a5d5f9774197529f763d5716a0 (93.00 B)
+│   │   │   ├── afabfd2abebf31384ca7797186a27a4b7dbee8 (21.00 B)
+│   │   ├── 44/
+│   │   │   ├── 7e1decc60f624f91fda496781a8508983c5f5a (49.00 B)
+│   │   ├── 46/
+│   │   │   ├── 123c8a05f7c8ae0d069692786b4f3b1a0648d7 (70.00 B)
+│   │   │   ├── 87ae11ef1dcc83eaac233fe7c446973d0cbd92 (349.00 B)
+│   │   ├── 48/
+│   │   │   ├── 1bb434814107eb79d7a30b676d344b0df2f8ce (438.00 B)
+│   │   ├── 4a/
+│   │   │   ├── 53bee8cb948a6e677a1a320d0ecfbe26d4062e (161.00 B)
+│   │   ├── 4f/
+│   │   │   ├── 0f1d64e58ba64d180ce43ee13bf9a17835fbca (1002.00 B)
+│   │   │   ├── 906e0c811fc9e230eb44819f509cd0627f2600 (2.40 KB)
+│   │   ├── 51/
+│   │   │   ├── 8f9bed9006dda16fb2c51cf1f50103a692bc6c (541.00 B)
+│   │   │   ├── f990b45dc88fdd77e0037c42ebb7a1177a75ef (131.00 B)
+│   │   ├── 53/
+│   │   │   ├── d40db20ccaa501c74e4d1e1b52cd2ecc4cc7bc (118.00 B)
+│   │   ├── 55/
+│   │   │   ├── ad80ddee03c0762b7fef7476cd714e4fc9f11d (153.00 B)
+│   │   ├── 56/
+│   │   │   ├── 016d887a0e3566b847c25524af2a537dbbf830 (46.00 B)
+│   │   ├── 57/
+│   │   │   ├── 8362f56815471af3eead5b1f290448b278a284 (559.00 B)
+│   │   ├── 5c/
+│   │   │   ├── 2a975830381ca79974858442dee8ac1e505ffb (1.01 KB)
+│   │   ├── 5d/
+│   │   │   ├── f59c6363326e790921b56405623d272401dd2c (1.18 KB)
+│   │   ├── 61/
+│   │   │   ├── fe237a3bc8134b239224834a857d95a49b800a (204.00 B)
+│   │   ├── 62/
+│   │   │   ├── b611da081676d42f6c3f78a2c91e7bcedddedb (1.75 KB)
+│   │   ├── 64/
+│   │   │   ├── bce6b85f8419771031a32e5c9f54ce6a69f666 (324.00 B)
+│   │   ├── 66/
+│   │   │   ├── 08a758630740a53b1557c1dc760ec9239f07de (57.00 B)
+│   │   │   ├── 9aef2d4581c837aaffdfcf79b4fa3583555537 (228.00 B)
+│   │   ├── 68/
+│   │   │   ├── 7bf2e68f20f5d920374d31d51e71bdde1578c9 (381.00 B)
+│   │   │   ├── 98682ba11a9d62c77c1cf72a0f4d508a27a7f9 (416.00 B)
+│   │   ├── 6d/
+│   │   │   ├── 0392a6c40658fae1d9b960a9fbc607616bfa06 (64.00 B)
+│   │   │   ├── 0a4d009f5ef8f048e5a8c32b54a00205f8b70b (320.00 B)
+│   │   │   ├── f0abcaeef96c4914547f77b82e13dc63a0703a (161.00 B)
+│   │   ├── 6f/
+│   │   │   ├── 3b755bf50c6b03d8714a9c6184705e6a08389f (180.00 B)
+│   │   ├── 71/
+│   │   │   ├── 57de280233e40aa36393318c71b97b682eb2d7 (737.00 B)
+│   │   ├── 72/
+│   │   │   ├── ff46fc99b2bf11f95d4e47132024f607ff964e (7.35 MB)
+│   │   ├── 74/
+│   │   │   ├── a6f0dbe3a9b4f06dff243492bdb74a2f3b78fd (341.00 B)
+│   │   ├── 7a/
+│   │   │   ├── a9f4fdf8d24fd6735a257a4e21f1d0b5bf6636 (45.00 B)
+│   │   ├── 7b/
+│   │   │   ├── 3006b6ee03430a07b5c217a8e9f2ad8c7bdaf5 (332.00 B)
+│   │   ├── 7d/
+│   │   │   ├── d806560b432e98929aff6a3a44157a06b08a45 (184.00 B)
+│   │   ├── 7f/
+│   │   │   ├── 3f07bac0bb84123c38e63af0cf92165b040239 (7.35 MB)
+│   │   ├── 81/
+│   │   │   ├── 58c33b65dc99ff65ef8eec870adb57b55bcd47 (292.00 B)
+│   │   ├── 88/
+│   │   │   ├── 0a8d15640658fb4b9f485fb8975dc59e775967 (221.00 B)
+│   │   ├── 8d/
+│   │   │   ├── 419481de7ba28a1fb067a9308b900b99b69dfd (1.04 KB)
+│   │   ├── 8e/
+│   │   │   ├── 715321be4a8571e1f8db1bccc7028f44f23aaa (136.00 B)
+│   │   │   ├── f72446e5a74e6cce703f9c93576ec17ea41e1c (1.06 KB)
+│   │   ├── 91/
+│   │   │   ├── 26ae37cbc3587421d6889eadd1d91fbf1994d4 (7.62 KB)
+│   │   │   ├── f36229509acdea144436e9c8cffe85f64c8192 (187.00 B)
+│   │   ├── 92/
+│   │   │   ├── 2f551105e1b8c176391b38c9436d45f172b546 (155.00 B)
+│   │   │   ├── 87f5083623b375139afb391af71cc533a7dd37 (5.80 KB)
+│   │   ├── 94/
+│   │   │   ├── 8a3070fe34c611c42c0d3ad3013a0dce358be0 (1.88 KB)
+│   │   │   ├── 8bd321c55d2da1bacc777f293c09fe21e3c877 (7.68 MB)
+│   │   │   ├── a25f7f4cb416c083d265558da75d457237d671 (155.00 B)
+│   │   ├── 95/
+│   │   │   ├── 97373d8a21d22cf557659de5254d5ecf6b064e (530.00 B)
+│   │   ├── 98/
+│   │   │   ├── 4f92921e272f32e7f1802c23b9b09e44c8c787 (2.04 KB)
+│   │   ├── 9b/
+│   │   │   ├── 2f2048c5002865ca544ecdb098bceef5000c98 (242.00 B)
+│   │   ├── 9e/
+│   │   │   ├── e9997b0b4726e57c27b2f7b21462b604ff8a88 (306.00 B)
+│   │   ├── 9f/
+│   │   │   ├── 91fec4b91eaf2f9a3fb2fef96ea242fbeb8825 (228.00 B)
+│   │   ├── a0/
+│   │   │   ├── d9ae830299645234af6d5c003774e153dbbf21 (454.00 B)
+│   │   ├── a1/
+│   │   │   ├── d5e5314749bf53e5c77b8912b842312b56ca94 (57.00 B)
+│   │   ├── a2/
+│   │   │   ├── a1ee70dd66c148b090f11bc30e39b1ba4fa925 (265.00 B)
+│   │   ├── a3/
+│   │   │   ├── a3412979bb45743d8da054a0dcf617b533bd00 (7.35 MB)
+│   │   │   ├── de34961096076e3ad578310142d8e33859d1bb (92.00 B)
+│   │   ├── a4/
+│   │   │   ├── 6ed55191187487f64e04a41935599f02e21775 (501.00 B)
+│   │   ├── a9/
+│   │   │   ├── e2bf332d8eb7c0b648ad9985ba48b11503e580 (30.59 KB)
+│   │   ├── aa/
+│   │   │   ├── 724b77071afcbd9bb398053e05adaf7ac9405a (157.00 B)
+│   │   │   ├── 7d6427e6fa1074b79ccd52ef67ac15c5637e85 (3.77 KB)
+│   │   ├── ae/
+│   │   │   ├── 420e568fbc2e5bf8bfb6322b819ccc76207274 (1.44 KB)
+│   │   ├── b1/
+│   │   │   ├── ae636d7adf88c03ba99d8a5a0a936098e64ee4 (63.00 B)
+│   │   ├── b2/
+│   │   │   ├── dfe3d1ba5cf3ee31b3ecc1ced89044a1f3b7a9 (2.85 KB)
+│   │   ├── b4/
+│   │   │   ├── 71944203f02ecdd30451a2a5425a27ea1cf67f (2.84 KB)
+│   │   │   ├── 91558a0e7c4fbc5f15de37fe0117b337c08688 (45.00 B)
+│   │   ├── b5/
+│   │   │   ├── 7ddaeadb21652a83f372cf07818a5215c6e439 (827.00 B)
+│   │   │   ├── c85bd7a46750f68d19a8dc0528dedcd666bc63 (3.31 KB)
+│   │   ├── b6/
+│   │   │   ├── 88339628bf6bafcc37a6ecf28c7fc998d17455 (173.00 B)
+│   │   │   ├── 9122537a70f8ec5cfcf98e68beed31d106926d (161.00 B)
+│   │   ├── b7/
+│   │   │   ├── cedde57702a80c5c1255779793b0ccb444695a (395.00 B)
+│   │   ├── b8/
+│   │   │   ├── 6273d9424b73937ca6ad7933f6b7eeb60f4a3d (145.00 B)
+│   │   ├── ba/
+│   │   │   ├── 84d7b97c1d4341f76ebec876ca1425e53029ed (194.00 B)
+│   │   ├── bb/
+│   │   │   ├── c8c836a9a2695d9dd6a57d6075793759c10a74 (204.00 B)
+│   │   ├── bf/
+│   │   │   ├── 29ac7689e302edcc0735887bb11a08c40b8b2d (157.00 B)
+│   │   ├── c0/
+│   │   │   ├── 33b6b2e70a2d6993c415f583601bc6745f63fb (92.00 B)
+│   │   │   ├── a57c46620fff558a1ad79ac66b144711fda7ae (8.12 KB)
+│   │   ├── c2/
+│   │   │   ├── 09e78ecd372343283f4157dcfd918ec5165bb3 (1.39 KB)
+│   │   │   ├── 5551f11740b0685a58e911338755c1dd035cda (605.00 B)
+│   │   ├── cf/
+│   │   │   ├── a47264b0ef54fdcbf4fbf8075352c50d7ab1e2 (3.92 KB)
+│   │   ├── d0/
+│   │   │   ├── 82d9596b9d703407c6cecdff0cf4713851777e (554.00 B)
+│   │   ├── d2/
+│   │   │   ├── a8d580be4a9494fbd66425941e1c5efbdfceab (188.00 B)
+│   │   ├── d3/
+│   │   │   ├── 22ad57292aa8da6e4c8e78a5563afdaaa99ea2 (7.35 MB)
+│   │   ├── d5/
+│   │   │   ├── 75dfac5b4bca199141a2ae30655a1629927fbc (5.58 KB)
+│   │   ├── d6/
+│   │   │   ├── 844a01be76b79995bb7c07c7fddebfeaee533e (97.00 B)
+│   │   ├── d7/
+│   │   │   ├── 0245cf36c89025eabeee5814550765481927ed (275.00 B)
+│   │   │   ├── 0cef0ee4c3f1ab31e4ecf30a3964bf8a0c7dbb (714.00 B)
+│   │   ├── d9/
+│   │   │   ├── 987adcf78649d53b22dbd41136f3158d87183c (1.61 KB)
+│   │   ├── db/
+│   │   │   ├── 30eae5d8b50e4c27fc30693f0bc67589cb1019 (191.00 B)
+│   │   │   ├── 37fce387e1c0e65bb6648507c3c4f88b3b966c (36.50 KB)
+│   │   │   ├── b193d2346cc12dda17554aeed43b7b9e591535 (33.00 B)
+│   │   ├── de/
+│   │   │   ├── 55c2e05de10a8bdd19f38aa8cca8e094ec10d0 (184.00 B)
+│   │   ├── e1/
+│   │   │   ├── 4c9b748e9ed7e36ca888d040d1fcf7d15e7921 (19.15 KB)
+│   │   ├── e4/
+│   │   │   ├── 61ac07e36686adc5e7d61b1545729b248b112b (368.00 B)
+│   │   ├── e7/
+│   │   │   ├── 08b1c023ec8b20f512888fe07c5bd3ff77bb8f (52.22 KB)
+│   │   ├── e8/
+│   │   │   ├── 827eddf703e2ddd4148bba3eca76ae517e014e (230.00 B)
+│   │   ├── ed/
+│   │   │   ├── 226adcc9c998b4d8bacbe0f216e1930e96f3ac (439.00 B)
+│   │   ├── ef/
+│   │   │   ├── a7777d8350ba9f80ddcbec8e66f670398c3ee4 (274.00 B)
+│   │   ├── f2/
+│   │   │   ├── a1327b30fb893ff3a51202efa0b71cb197cc2c (45.00 B)
+│   │   ├── f7/
+│   │   │   ├── 399acc4a5aadf9afcbdd189602b4add2834c4d (974.00 B)
+│   │   ├── f8/
+│   │   │   ├── 051a6f973e69a86e6f07f1a1c87f17a31c7235 (184.00 B)
+│   │   │   ├── 9048109a48063b960ea2550634075a4f99eb2c (144.00 B)
+│   │   ├── fa/
+│   │   │   ├── 0f996d2c2a6bdd11f5371de4268c8389d6c720 (291.00 B)
+│   │   ├── fc/
+│   │   │   ├── 19f09efcf3b791d0e2b752d05de24a0d2b443b (96.00 B)
+│   │   ├── fd/
+│   │   │   ├── c6b8233720a03a527eeebde15c747ed0f6ac06 (1.31 KB)
+│   │   ├── fe/
+│   │   │   ├── 594404754644c3907af7b5abeac23ffe60ae87 (196.00 B)
+│   │   ├── ff/
+│   │   │   ├── 9ac089ac80876ab04e40a7fc08d62033d56fbf (7.34 MB)
+│   │   │   ├── b26fd55ccc42c0295e8690b0c0e89bd9000d55 (55.00 B)
+│   ├── refs/
+│   │   ├── heads/
+│   │   │   ├── main (41.00 B)
+│   │   ├── remotes/
+│   │   │   ├── origin/
+│   │   │   │   ├── main (41.00 B)
+├── .gitignore (225.00 B)
+├── .gradle/
+│   ├── 8.11.1/
+│   │   ├── checksums/
+│   │   │   ├── checksums.lock (17.00 B)
+│   │   │   ├── md5-checksums.bin (39.99 KB)
+│   │   │   ├── sha1-checksums.bin (165.71 KB)
+│   │   ├── executionHistory/
+│   │   │   ├── executionHistory.bin (4.82 MB)
+│   │   │   ├── executionHistory.lock (17.00 B)
+│   │   ├── expanded/
+│   │   ├── fileChanges/
+│   │   │   ├── last-build.bin (1.00 B)
+│   │   ├── fileHashes/
+│   │   │   ├── fileHashes.bin (244.50 KB)
+│   │   │   ├── fileHashes.lock (17.00 B)
+│   │   │   ├── resourceHashesCache.bin (31.08 KB)
+│   │   ├── gc.properties (0.00 B)
+│   │   ├── vcsMetadata/
+│   ├── buildOutputCleanup/
+│   │   ├── buildOutputCleanup.lock (17.00 B)
+│   │   ├── cache.properties (60.00 B)
+│   │   ├── outputFiles.bin (52.86 KB)
+│   ├── config.properties (92.00 B)
+│   ├── file-system.probe (8.00 B)
+│   ├── kotlin/
+│   │   ├── errors/
+│   ├── vcs-1/
+│   │   ├── gc.properties (0.00 B)
+├── .idea/
+│   ├── .gitignore (50.00 B)
+│   ├── .name (17.00 B)
+│   ├── AndroidProjectSystem.xml (217.00 B)
+│   ├── TopicsDiabetes.iml (344.00 B)
+│   ├── caches/
+│   │   ├── deviceStreaming.xml (60.41 KB)
+│   ├── compiler.xml (174.00 B)
+│   ├── deploymentTargetSelector.xml (638.00 B)
+│   ├── gradle.xml (776.00 B)
+│   ├── inspectionProfiles/
+│   │   ├── Project_Default.xml (276.00 B)
+│   ├── kotlinc.xml (181.00 B)
+│   ├── migrations.xml (263.00 B)
+│   ├── misc.xml (613.00 B)
+│   ├── modules/
+│   │   ├── app/
+│   │   │   ├── Topics_-_Diabetes.app.main.iml (325.00 B)
+│   ├── modules.xml (335.00 B)
+│   ├── runConfigurations.xml (980.00 B)
+│   ├── vcs.xml (185.00 B)
+│   ├── workspace.xml (26.08 KB)
+├── INTERNATIONALIZATION_GUIDE.md (7.54 KB)
+├── app/
+│   ├── .gitignore (6.00 B)
+│   ├── build/
+│   │   ├── intermediates/
+│   │   │   ├── annotation_processor_list/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── javaPreCompileDebug/
+│   │   │   │   │   │   ├── annotationProcessors.json (84.00 B)
+│   │   │   ├── apk/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── app-debug.apk (89.74 MB)
+│   │   │   │   │   ├── output-metadata.json (421.00 B)
+│   │   │   ├── apk_ide_redirect_file/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── createDebugApkListingFileRedirect/
+│   │   │   │   │   │   ├── redirect.txt (72.00 B)
+│   │   │   ├── app_metadata/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── writeDebugAppMetadata/
+│   │   │   │   │   │   ├── app-metadata.properties (56.00 B)
+│   │   │   ├── assets/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeDebugAssets/
+│   │   │   │   │   │   ├── Epithelization_045.tflite (7.93 MB)
+│   │   │   │   │   │   ├── GT_model_170.tflite (8.00 MB)
+│   │   │   │   │   │   ├── Granulation_Tissue.tflite (7.93 MB)
+│   │   │   │   │   │   ├── Necrotic_Tissue.tflite (7.93 MB)
+│   │   │   │   │   │   ├── Slough.tflite (7.93 MB)
+│   │   │   │   │   │   ├── Tendon.tflite (7.93 MB)
+│   │   │   │   │   │   ├── bond.tflite (7.93 MB)
+│   │   │   │   │   │   ├── model_config.json (2.28 KB)
+│   │   │   ├── compatible_screen_manifest/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── createDebugCompatibleScreenManifests/
+│   │   │   │   │   │   ├── output-metadata.json (209.00 B)
+│   │   │   ├── compile_and_runtime_not_namespaced_r_class_jar/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugResources/
+│   │   │   │   │   │   ├── R.jar (815.92 KB)
+│   │   │   ├── compressed_assets/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── compressDebugAssets/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── assets/
+│   │   │   │   │   │   │   │   ├── Epithelization_045.tflite.jar (7.93 MB)
+│   │   │   │   │   │   │   │   ├── GT_model_170.tflite.jar (8.00 MB)
+│   │   │   │   │   │   │   │   ├── Granulation_Tissue.tflite.jar (7.93 MB)
+│   │   │   │   │   │   │   │   ├── Necrotic_Tissue.tflite.jar (7.93 MB)
+│   │   │   │   │   │   │   │   ├── Slough.tflite.jar (7.93 MB)
+│   │   │   │   │   │   │   │   ├── Tendon.tflite.jar (7.93 MB)
+│   │   │   │   │   │   │   │   ├── bond.tflite.jar (7.93 MB)
+│   │   │   │   │   │   │   │   ├── model_config.json.jar (691.00 B)
+│   │   │   ├── desugar_graph/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── dexBuilderDebug/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── currentProject/
+│   │   │   │   │   │   │   │   ├── dirs_bucket_0/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── dirs_bucket_1/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── dirs_bucket_2/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── dirs_bucket_3/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── jar_d7103b090ed9f95222c25e09f513c800ba1e1e27a092f651d86364968737fb47_bucket_0/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── jar_d7103b090ed9f95222c25e09f513c800ba1e1e27a092f651d86364968737fb47_bucket_1/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── jar_d7103b090ed9f95222c25e09f513c800ba1e1e27a092f651d86364968737fb47_bucket_2/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   │   │   │   │   │   ├── jar_d7103b090ed9f95222c25e09f513c800ba1e1e27a092f651d86364968737fb47_bucket_3/
+│   │   │   │   │   │   │   │   │   ├── graph.bin (235.00 B)
+│   │   │   ├── dex/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeExtDexDebug/
+│   │   │   │   │   │   ├── classes.dex (8.77 MB)
+│   │   │   │   │   │   ├── classes2.dex (5.96 MB)
+│   │   │   │   │   ├── mergeProjectDexDebug/
+│   │   │   │   │   │   ├── 0/
+│   │   │   │   │   │   │   ├── classes.dex (513.81 KB)
+│   │   │   │   │   │   ├── 3/
+│   │   │   │   │   │   │   ├── classes.dex (364.14 KB)
+│   │   │   ├── dex_archive_input_jar_hashes/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── dexBuilderDebug/
+│   │   │   │   │   │   ├── out (389.00 B)
+│   │   │   ├── dex_number_of_buckets_file/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── dexBuilderDebug/
+│   │   │   │   │   │   ├── out (1.00 B)
+│   │   │   ├── incremental/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeDebugResources/
+│   │   │   │   │   │   ├── compile-file-map.properties (7.02 KB)
+│   │   │   │   │   │   ├── merged.dir/
+│   │   │   │   │   │   │   ├── values/
+│   │   │   │   │   │   │   │   ├── values.xml (845.46 KB)
+│   │   │   │   │   │   │   ├── values-af/
+│   │   │   │   │   │   │   │   ├── values-af.xml (9.59 KB)
+│   │   │   │   │   │   │   ├── values-am/
+│   │   │   │   │   │   │   │   ├── values-am.xml (10.71 KB)
+│   │   │   │   │   │   │   ├── values-ar/
+│   │   │   │   │   │   │   │   ├── values-ar.xml (11.11 KB)
+│   │   │   │   │   │   │   ├── values-as/
+│   │   │   │   │   │   │   │   ├── values-as.xml (10.54 KB)
+│   │   │   │   │   │   │   ├── values-az/
+│   │   │   │   │   │   │   │   ├── values-az.xml (9.89 KB)
+│   │   │   │   │   │   │   ├── values-b+es+419/
+│   │   │   │   │   │   │   │   ├── values-b+es+419.xml (6.35 KB)
+│   │   │   │   │   │   │   ├── values-b+sr+Latn/
+│   │   │   │   │   │   │   │   ├── values-b+sr+Latn.xml (9.92 KB)
+│   │   │   │   │   │   │   ├── values-be/
+│   │   │   │   │   │   │   │   ├── values-be.xml (11.48 KB)
+│   │   │   │   │   │   │   ├── values-bg/
+│   │   │   │   │   │   │   │   ├── values-bg.xml (11.41 KB)
+│   │   │   │   │   │   │   ├── values-bn/
+│   │   │   │   │   │   │   │   ├── values-bn.xml (12.36 KB)
+│   │   │   │   │   │   │   ├── values-bs/
+│   │   │   │   │   │   │   │   ├── values-bs.xml (9.94 KB)
+│   │   │   │   │   │   │   ├── values-ca/
+│   │   │   │   │   │   │   │   ├── values-ca.xml (10.03 KB)
+│   │   │   │   │   │   │   ├── values-cs/
+│   │   │   │   │   │   │   │   ├── values-cs.xml (10.00 KB)
+│   │   │   │   │   │   │   ├── values-da/
+│   │   │   │   │   │   │   │   ├── values-da.xml (9.63 KB)
+│   │   │   │   │   │   │   ├── values-de/
+│   │   │   │   │   │   │   │   ├── values-de.xml (9.90 KB)
+│   │   │   │   │   │   │   ├── values-el/
+│   │   │   │   │   │   │   │   ├── values-el.xml (11.57 KB)
+│   │   │   │   │   │   │   ├── values-en/
+│   │   │   │   │   │   │   │   ├── values-en.xml (20.71 KB)
+│   │   │   │   │   │   │   ├── values-en-rAU/
+│   │   │   │   │   │   │   │   ├── values-en-rAU.xml (3.59 KB)
+│   │   │   │   │   │   │   ├── values-en-rCA/
+│   │   │   │   │   │   │   │   ├── values-en-rCA.xml (3.59 KB)
+│   │   │   │   │   │   │   ├── values-en-rGB/
+│   │   │   │   │   │   │   │   ├── values-en-rGB.xml (9.52 KB)
+│   │   │   │   │   │   │   ├── values-en-rIN/
+│   │   │   │   │   │   │   │   ├── values-en-rIN.xml (3.59 KB)
+│   │   │   │   │   │   │   ├── values-en-rXC/
+│   │   │   │   │   │   │   │   ├── values-en-rXC.xml (14.37 KB)
+│   │   │   │   │   │   │   ├── values-es/
+│   │   │   │   │   │   │   │   ├── values-es.xml (9.98 KB)
+│   │   │   │   │   │   │   ├── values-es-rUS/
+│   │   │   │   │   │   │   │   ├── values-es-rUS.xml (9.95 KB)
+│   │   │   │   │   │   │   ├── values-et/
+│   │   │   │   │   │   │   │   ├── values-et.xml (9.79 KB)
+│   │   │   │   │   │   │   ├── values-eu/
+│   │   │   │   │   │   │   │   ├── values-eu.xml (9.88 KB)
+│   │   │   │   │   │   │   ├── values-fa/
+│   │   │   │   │   │   │   │   ├── values-fa.xml (10.73 KB)
+│   │   │   │   │   │   │   ├── values-fi/
+│   │   │   │   │   │   │   │   ├── values-fi.xml (9.73 KB)
+│   │   │   │   │   │   │   ├── values-fr/
+│   │   │   │   │   │   │   │   ├── values-fr.xml (10.02 KB)
+│   │   │   │   │   │   │   ├── values-fr-rCA/
+│   │   │   │   │   │   │   │   ├── values-fr-rCA.xml (10.08 KB)
+│   │   │   │   │   │   │   ├── values-gl/
+│   │   │   │   │   │   │   │   ├── values-gl.xml (10.05 KB)
+│   │   │   │   │   │   │   ├── values-gu/
+│   │   │   │   │   │   │   │   ├── values-gu.xml (12.03 KB)
+│   │   │   │   │   │   │   ├── values-h320dp-port-v13/
+│   │   │   │   │   │   │   │   ├── values-h320dp-port-v13.xml (127.00 B)
+│   │   │   │   │   │   │   ├── values-h360dp-land-v13/
+│   │   │   │   │   │   │   │   ├── values-h360dp-land-v13.xml (624.00 B)
+│   │   │   │   │   │   │   ├── values-h480dp-land-v13/
+│   │   │   │   │   │   │   │   ├── values-h480dp-land-v13.xml (624.00 B)
+│   │   │   │   │   │   │   ├── values-h550dp-port-v13/
+│   │   │   │   │   │   │   │   ├── values-h550dp-port-v13.xml (128.00 B)
+│   │   │   │   │   │   │   ├── values-h720dp-v13/
+│   │   │   │   │   │   │   │   ├── values-h720dp-v13.xml (130.00 B)
+│   │   │   │   │   │   │   ├── values-hdpi-v4/
+│   │   │   │   │   │   │   │   ├── values-hdpi-v4.xml (340.00 B)
+│   │   │   │   │   │   │   ├── values-hi/
+│   │   │   │   │   │   │   │   ├── values-hi.xml (12.31 KB)
+│   │   │   │   │   │   │   ├── values-hr/
+│   │   │   │   │   │   │   │   ├── values-hr.xml (9.94 KB)
+│   │   │   │   │   │   │   ├── values-hu/
+│   │   │   │   │   │   │   │   ├── values-hu.xml (10.03 KB)
+│   │   │   │   │   │   │   ├── values-hy/
+│   │   │   │   │   │   │   │   ├── values-hy.xml (11.11 KB)
+│   │   │   │   │   │   │   ├── values-in/
+│   │   │   │   │   │   │   │   ├── values-in.xml (9.69 KB)
+│   │   │   │   │   │   │   ├── values-is/
+│   │   │   │   │   │   │   │   ├── values-is.xml (9.70 KB)
+│   │   │   │   │   │   │   ├── values-it/
+│   │   │   │   │   │   │   │   ├── values-it.xml (9.89 KB)
+│   │   │   │   │   │   │   ├── values-iw/
+│   │   │   │   │   │   │   │   ├── values-iw.xml (10.46 KB)
+│   │   │   │   │   │   │   ├── values-ja/
+│   │   │   │   │   │   │   │   ├── values-ja.xml (10.00 KB)
+│   │   │   │   │   │   │   ├── values-ka/
+│   │   │   │   │   │   │   │   ├── values-ka.xml (12.49 KB)
+│   │   │   │   │   │   │   ├── values-kk/
+│   │   │   │   │   │   │   │   ├── values-kk.xml (10.95 KB)
+│   │   │   │   │   │   │   ├── values-km/
+│   │   │   │   │   │   │   │   ├── values-km.xml (12.52 KB)
+│   │   │   │   │   │   │   ├── values-kn/
+│   │   │   │   │   │   │   │   ├── values-kn.xml (12.86 KB)
+│   │   │   │   │   │   │   ├── values-ko/
+│   │   │   │   │   │   │   │   ├── values-ko.xml (9.79 KB)
+│   │   │   │   │   │   │   ├── values-ky/
+│   │   │   │   │   │   │   │   ├── values-ky.xml (11.24 KB)
+│   │   │   │   │   │   │   ├── values-land/
+│   │   │   │   │   │   │   │   ├── values-land.xml (2.88 KB)
+│   │   │   │   │   │   │   ├── values-large-v4/
+│   │   │   │   │   │   │   │   ├── values-large-v4.xml (1.22 KB)
+│   │   │   │   │   │   │   ├── values-ldltr-v21/
+│   │   │   │   │   │   │   │   ├── values-ldltr-v21.xml (176.00 B)
+│   │   │   │   │   │   │   ├── values-ldrtl-v17/
+│   │   │   │   │   │   │   │   ├── values-ldrtl-v17.xml (340.00 B)
+│   │   │   │   │   │   │   ├── values-lo/
+│   │   │   │   │   │   │   │   ├── values-lo.xml (12.05 KB)
+│   │   │   │   │   │   │   ├── values-lt/
+│   │   │   │   │   │   │   │   ├── values-lt.xml (10.23 KB)
+│   │   │   │   │   │   │   ├── values-lv/
+│   │   │   │   │   │   │   │   ├── values-lv.xml (10.27 KB)
+│   │   │   │   │   │   │   ├── values-mk/
+│   │   │   │   │   │   │   │   ├── values-mk.xml (11.20 KB)
+│   │   │   │   │   │   │   ├── values-ml/
+│   │   │   │   │   │   │   │   ├── values-ml.xml (13.30 KB)
+│   │   │   │   │   │   │   ├── values-mn/
+│   │   │   │   │   │   │   │   ├── values-mn.xml (11.05 KB)
+│   │   │   │   │   │   │   ├── values-mr/
+│   │   │   │   │   │   │   │   ├── values-mr.xml (12.09 KB)
+│   │   │   │   │   │   │   ├── values-ms/
+│   │   │   │   │   │   │   │   ├── values-ms.xml (9.72 KB)
+│   │   │   │   │   │   │   ├── values-my/
+│   │   │   │   │   │   │   │   ├── values-my.xml (12.94 KB)
+│   │   │   │   │   │   │   ├── values-nb/
+│   │   │   │   │   │   │   │   ├── values-nb.xml (9.51 KB)
+│   │   │   │   │   │   │   ├── values-ne/
+│   │   │   │   │   │   │   │   ├── values-ne.xml (12.63 KB)
+│   │   │   │   │   │   │   ├── values-night-v8/
+│   │   │   │   │   │   │   │   ├── values-night-v8.xml (4.68 KB)
+│   │   │   │   │   │   │   ├── values-nl/
+│   │   │   │   │   │   │   │   ├── values-nl.xml (9.80 KB)
+│   │   │   │   │   │   │   ├── values-or/
+│   │   │   │   │   │   │   │   ├── values-or.xml (10.59 KB)
+│   │   │   │   │   │   │   ├── values-pa/
+│   │   │   │   │   │   │   │   ├── values-pa.xml (11.74 KB)
+│   │   │   │   │   │   │   ├── values-pl/
+│   │   │   │   │   │   │   │   ├── values-pl.xml (10.02 KB)
+│   │   │   │   │   │   │   ├── values-port/
+│   │   │   │   │   │   │   │   ├── values-port.xml (119.00 B)
+│   │   │   │   │   │   │   ├── values-pt/
+│   │   │   │   │   │   │   │   ├── values-pt.xml (3.70 KB)
+│   │   │   │   │   │   │   ├── values-pt-rBR/
+│   │   │   │   │   │   │   │   ├── values-pt-rBR.xml (9.92 KB)
+│   │   │   │   │   │   │   ├── values-pt-rPT/
+│   │   │   │   │   │   │   │   ├── values-pt-rPT.xml (9.95 KB)
+│   │   │   │   │   │   │   ├── values-ro/
+│   │   │   │   │   │   │   │   ├── values-ro.xml (10.02 KB)
+│   │   │   │   │   │   │   ├── values-ru/
+│   │   │   │   │   │   │   │   ├── values-ru.xml (11.38 KB)
+│   │   │   │   │   │   │   ├── values-si/
+│   │   │   │   │   │   │   │   ├── values-si.xml (12.08 KB)
+│   │   │   │   │   │   │   ├── values-sk/
+│   │   │   │   │   │   │   │   ├── values-sk.xml (10.01 KB)
+│   │   │   │   │   │   │   ├── values-sl/
+│   │   │   │   │   │   │   │   ├── values-sl.xml (9.96 KB)
+│   │   │   │   │   │   │   ├── values-small-v4/
+│   │   │   │   │   │   │   │   ├── values-small-v4.xml (348.00 B)
+│   │   │   │   │   │   │   ├── values-sq/
+│   │   │   │   │   │   │   │   ├── values-sq.xml (9.90 KB)
+│   │   │   │   │   │   │   ├── values-sr/
+│   │   │   │   │   │   │   │   ├── values-sr.xml (11.16 KB)
+│   │   │   │   │   │   │   ├── values-sv/
+│   │   │   │   │   │   │   │   ├── values-sv.xml (9.68 KB)
+│   │   │   │   │   │   │   ├── values-sw/
+│   │   │   │   │   │   │   │   ├── values-sw.xml (9.83 KB)
+│   │   │   │   │   │   │   ├── values-sw600dp-v13/
+│   │   │   │   │   │   │   │   ├── values-sw600dp-v13.xml (1.50 KB)
+│   │   │   │   │   │   │   ├── values-ta/
+│   │   │   │   │   │   │   │   ├── values-ta.xml (13.29 KB)
+│   │   │   │   │   │   │   ├── values-te/
+│   │   │   │   │   │   │   │   ├── values-te.xml (12.93 KB)
+│   │   │   │   │   │   │   ├── values-th/
+│   │   │   │   │   │   │   │   ├── values-th.xml (11.87 KB)
+│   │   │   │   │   │   │   ├── values-tl/
+│   │   │   │   │   │   │   │   ├── values-tl.xml (10.00 KB)
+│   │   │   │   │   │   │   ├── values-tr/
+│   │   │   │   │   │   │   │   ├── values-tr.xml (9.77 KB)
+│   │   │   │   │   │   │   ├── values-uk/
+│   │   │   │   │   │   │   │   ├── values-uk.xml (11.27 KB)
+│   │   │   │   │   │   │   ├── values-ur/
+│   │   │   │   │   │   │   │   ├── values-ur.xml (10.89 KB)
+│   │   │   │   │   │   │   ├── values-uz/
+│   │   │   │   │   │   │   │   ├── values-uz.xml (9.81 KB)
+│   │   │   │   │   │   │   ├── values-v16/
+│   │   │   │   │   │   │   │   ├── values-v16.xml (236.00 B)
+│   │   │   │   │   │   │   ├── values-v17/
+│   │   │   │   │   │   │   │   ├── values-v17.xml (3.47 KB)
+│   │   │   │   │   │   │   ├── values-v18/
+│   │   │   │   │   │   │   │   ├── values-v18.xml (112.00 B)
+│   │   │   │   │   │   │   ├── values-v21/
+│   │   │   │   │   │   │   │   ├── values-v21.xml (37.98 KB)
+│   │   │   │   │   │   │   ├── values-v22/
+│   │   │   │   │   │   │   │   ├── values-v22.xml (777.00 B)
+│   │   │   │   │   │   │   ├── values-v23/
+│   │   │   │   │   │   │   │   ├── values-v23.xml (5.35 KB)
+│   │   │   │   │   │   │   ├── values-v24/
+│   │   │   │   │   │   │   │   ├── values-v24.xml (1.52 KB)
+│   │   │   │   │   │   │   ├── values-v25/
+│   │   │   │   │   │   │   │   ├── values-v25.xml (427.00 B)
+│   │   │   │   │   │   │   ├── values-v26/
+│   │   │   │   │   │   │   │   ├── values-v26.xml (897.00 B)
+│   │   │   │   │   │   │   ├── values-v28/
+│   │   │   │   │   │   │   │   ├── values-v28.xml (1.92 KB)
+│   │   │   │   │   │   │   ├── values-v31/
+│   │   │   │   │   │   │   │   ├── values-v31.xml (43.18 KB)
+│   │   │   │   │   │   │   ├── values-v34/
+│   │   │   │   │   │   │   │   ├── values-v34.xml (9.55 KB)
+│   │   │   │   │   │   │   ├── values-vi/
+│   │   │   │   │   │   │   │   ├── values-vi.xml (10.12 KB)
+│   │   │   │   │   │   │   ├── values-w320dp-land-v13/
+│   │   │   │   │   │   │   │   ├── values-w320dp-land-v13.xml (180.00 B)
+│   │   │   │   │   │   │   ├── values-w360dp-port-v13/
+│   │   │   │   │   │   │   │   ├── values-w360dp-port-v13.xml (555.00 B)
+│   │   │   │   │   │   │   ├── values-w400dp-port-v13/
+│   │   │   │   │   │   │   │   ├── values-w400dp-port-v13.xml (555.00 B)
+│   │   │   │   │   │   │   ├── values-w600dp-land-v13/
+│   │   │   │   │   │   │   │   ├── values-w600dp-land-v13.xml (118.00 B)
+│   │   │   │   │   │   │   ├── values-watch-v20/
+│   │   │   │   │   │   │   │   ├── values-watch-v20.xml (566.00 B)
+│   │   │   │   │   │   │   ├── values-watch-v21/
+│   │   │   │   │   │   │   │   ├── values-watch-v21.xml (737.00 B)
+│   │   │   │   │   │   │   ├── values-xlarge-v4/
+│   │   │   │   │   │   │   │   ├── values-xlarge-v4.xml (481.00 B)
+│   │   │   │   │   │   │   ├── values-zh-rCN/
+│   │   │   │   │   │   │   │   ├── values-zh-rCN.xml (9.61 KB)
+│   │   │   │   │   │   │   ├── values-zh-rHK/
+│   │   │   │   │   │   │   │   ├── values-zh-rHK.xml (9.62 KB)
+│   │   │   │   │   │   │   ├── values-zh-rTW/
+│   │   │   │   │   │   │   │   ├── values-zh-rTW.xml (9.62 KB)
+│   │   │   │   │   │   │   ├── values-zu/
+│   │   │   │   │   │   │   │   ├── values-zu.xml (9.88 KB)
+│   │   │   │   │   │   ├── merger.xml (1.95 MB)
+│   │   │   │   │   ├── packageDebugResources/
+│   │   │   │   │   │   ├── compile-file-map.properties (7.02 KB)
+│   │   │   │   │   │   ├── merged.dir/
+│   │   │   │   │   │   │   ├── values/
+│   │   │   │   │   │   │   │   ├── values.xml (21.01 KB)
+│   │   │   │   │   │   │   ├── values-en/
+│   │   │   │   │   │   │   │   ├── values-en.xml (20.71 KB)
+│   │   │   │   │   │   │   ├── values-night-v8/
+│   │   │   │   │   │   │   │   ├── values-night-v8.xml (185.00 B)
+│   │   │   │   │   │   ├── merger.xml (45.96 KB)
+│   │   │   │   ├── debug-mergeJavaRes/
+│   │   │   │   │   ├── merge-state (11.97 KB)
+│   │   │   │   │   ├── zip-cache/
+│   │   │   │   │   │   ├── 0XKLVJhVNWH4KGKsjc3Y7KzpK50=.zip (25.38 KB)
+│   │   │   │   │   │   ├── 2+Ekma31fd8sBAmR8gPCYlxQPrk=.zip (96.51 KB)
+│   │   │   │   │   │   ├── 2YPzeovchorSvLZERMOJlmbYBNQ=.zip (66.64 KB)
+│   │   │   │   │   │   ├── 3Y8PdI40kMyTh6cHWL4X69lKuXM=.zip (407.11 KB)
+│   │   │   │   │   │   ├── 4xLGPLHxCaItwu2d4ItFJkQz94g=.zip (111.49 KB)
+│   │   │   │   │   │   ├── 5ZV7BDo5nWyhAA_jf9Cw1P41m5g=.zip (27.29 KB)
+│   │   │   │   │   │   ├── 5ZztVoue5j6ABj5+jAMixTQceUU=.zip (11.01 KB)
+│   │   │   │   │   │   ├── 5m0w8ktAt7QmAcD7bVzzgbDR1Us=.zip (7.48 KB)
+│   │   │   │   │   │   ├── 6LBVWnZC6nc0hwHvuw_OM2KZkE8=.zip (382.04 KB)
+│   │   │   │   │   │   ├── 7OdSebH029vwjO6lvom+gjlhFJU=.zip (9.33 KB)
+│   │   │   │   │   │   ├── 7R57ffG_MkRC_MNrEwMij1PHK+E=.zip (58.99 KB)
+│   │   │   │   │   │   ├── A4DRXDVbH9Z3G2yTm6TTIDlp7GU=.zip (2.79 KB)
+│   │   │   │   │   │   ├── ABN987Vko6QXNJRyEC+66f+Jp+s=.zip (386.81 KB)
+│   │   │   │   │   │   ├── BSq2bUMtNLnd827Ndq1v7Crgvak=.zip (20.15 KB)
+│   │   │   │   │   │   ├── BTct5kgd1ldwGL0Tted6pVBubDA=.zip (1.99 KB)
+│   │   │   │   │   │   ├── Bem9QxFgVVfldTqhQnvw2s6iM7c=.zip (11.23 KB)
+│   │   │   │   │   │   ├── CXlHTzqznBwDThuIrcB_o7dvSFE=.zip (40.71 KB)
+│   │   │   │   │   │   ├── CgT4OPsXuSd0GskyK4hgm+6pfho=.zip (15.11 KB)
+│   │   │   │   │   │   ├── CxkRrnzgU1P4gtAFtjwtsqyQI1E=.zip (1.29 MB)
+│   │   │   │   │   │   ├── CzwVhQBVSD+cc_8XZMzcqpo42iQ=.zip (914.60 KB)
+│   │   │   │   │   │   ├── DKntJ2tI9ZscJKlMiqp9mqJGNYw=.zip (5.47 KB)
+│   │   │   │   │   │   ├── FApUvvVCMBwjKecLJ8rVbAnBBns=.zip (32.56 KB)
+│   │   │   │   │   │   ├── FJPTYwZ9zUTVsKFO4SLAzRC_LHk=.zip (2.28 KB)
+│   │   │   │   │   │   ├── GFSwUpa92IN9K3fh_DjAqO3G_64=.zip (571.82 KB)
+│   │   │   │   │   │   ├── GvGOs_jccxDlpbPChleiaSbEKnU=.zip (14.20 KB)
+│   │   │   │   │   │   ├── HQFZ4vuFdh81wfo+72SfEBA5JUo=.zip (21.29 KB)
+│   │   │   │   │   │   ├── I3_9ceEl4NZ01926z4XCWTMUZ20=.zip (17.22 KB)
+│   │   │   │   │   │   ├── I77qxR6IodXo33qbved0QmY9UkY=.zip (37.27 KB)
+│   │   │   │   │   │   ├── IkKwmUqT0sSNy5H1z1Y4OAKiYRQ=.zip (6.12 KB)
+│   │   │   │   │   │   ├── Kkt7ex9yBNGdHBldQHij268Ukn0=.zip (1.48 MB)
+│   │   │   │   │   │   ├── Ld3rpDU6TzOqZV+mg3cPETxRZKc=.zip (32.57 KB)
+│   │   │   │   │   │   ├── LePwYYmrVTjFXxiE_joz8QxvSf0=.zip (34.35 KB)
+│   │   │   │   │   │   ├── Lxe8TCn0cQg29750850ydpFFqMo=.zip (448.07 KB)
+│   │   │   │   │   │   ├── MXwa_zwLyDFRxE0GJ8dMrU6JUmc=.zip (15.25 KB)
+│   │   │   │   │   │   ├── O7EOJ7vVDVt4ZOCZtICPela0OyQ=.zip (1.64 MB)
+│   │   │   │   │   │   ├── PQNfeoTPw+L2eu5E2E4isr9NxS8=.zip (2.74 KB)
+│   │   │   │   │   │   ├── Q428Btn8do83cJoQ2mjIP8+C0Ac=.zip (31.16 KB)
+│   │   │   │   │   │   ├── R6_Sl5HKvuDyRmAPhFDVHNZmXfk=.zip (969.00 B)
+│   │   │   │   │   │   ├── RYu0_CkLfxuZQ5e3eyPI0LpHvA0=.zip (4.11 KB)
+│   │   │   │   │   │   ├── STqKd03k_yqaBv_wAmPe1IjnD3w=.zip (55.29 KB)
+│   │   │   │   │   │   ├── SlD4AxREIfOYz26xZGOzdSIkPTU=.zip (280.53 KB)
+│   │   │   │   │   │   ├── TGR6tV4cvO8jNxXiWNwHJCQi5RA=.zip (222.17 KB)
+│   │   │   │   │   │   ├── TUMzOzJZHsEO_j6NG5NQVm8AUaM=.zip (19.10 KB)
+│   │   │   │   │   │   ├── UEpj9jlhvKAiWm3Okl20CDYYKq0=.zip (66.31 KB)
+│   │   │   │   │   │   ├── V4QACAP3B17dV1TjQ+F4RUg479E=.zip (518.72 KB)
+│   │   │   │   │   │   ├── VrhT3vq2PkWtW0JzgV2CbiS4xIs=.zip (768.07 KB)
+│   │   │   │   │   │   ├── Xo7FtSve+bGCEXznpYZb72h9A3w=.zip (6.63 KB)
+│   │   │   │   │   │   ├── YCx_+HwhtA4OKuAw7Y07Dgudjm0=.zip (19.31 KB)
+│   │   │   │   │   │   ├── aS6u6O3iAsBaHeSVmkIMUI1S2Xk=.zip (54.81 KB)
+│   │   │   │   │   │   ├── ajfty4u4tqRUS03ur2C90GnSmf8=.zip (773.37 KB)
+│   │   │   │   │   │   ├── ajzmkf8fwN5cKiGz7Gxvw6ZtcyI=.zip (152.72 KB)
+│   │   │   │   │   │   ├── bn9yH8ay1_S_Os2PgxFuyIcIzQM=.zip (4.08 KB)
+│   │   │   │   │   │   ├── boAY73+GDLB5OHoc4HEeULXeENE=.zip (54.00 KB)
+│   │   │   │   │   │   ├── eQGEWtzoO4LAygEVsfXV1dRvcVY=.zip (6.71 KB)
+│   │   │   │   │   │   ├── eb_XaZ2Zs7hHH3hhUEarQxCUPYw=.zip (20.25 KB)
+│   │   │   │   │   │   ├── ekkVSPmIpWjNuG9YUhBuyCUZmnk=.zip (31.74 KB)
+│   │   │   │   │   │   ├── exiTFC8vaqAWnbWi1VsE+C+LHNw=.zip (757.61 KB)
+│   │   │   │   │   │   ├── g2LCXtB+NKDrkNg1SOKXZpETdWM=.zip (31.45 KB)
+│   │   │   │   │   │   ├── hxPpYfQINLNBWfP7KxxnDX4dRjg=.zip (5.05 KB)
+│   │   │   │   │   │   ├── iYYPPfgJ0cABHUtgKwclC0SN2WQ=.zip (33.51 KB)
+│   │   │   │   │   │   ├── ijSHXTGTZXIRfFLFHR+zftFLCjE=.zip (34.83 KB)
+│   │   │   │   │   │   ├── jjHXp7jZPzV1Ag+n58fw1pcvG3k=.zip (189.33 KB)
+│   │   │   │   │   │   ├── kawvDy5wAESCJpstnhhuVbSpYBM=.zip (21.15 KB)
+│   │   │   │   │   │   ├── lZ0vapiTf1+psPJ9iY_Prk6K17s=.zip (40.86 KB)
+│   │   │   │   │   │   ├── mSC5YFuFHU1en6jOqgSuDNrWxCs=.zip (22.57 KB)
+│   │   │   │   │   │   ├── o2aTiy0ajKsFoCZ858Y0r2rPl1k=.zip (498.67 KB)
+│   │   │   │   │   │   ├── o57MteGAahIWs6RHx_iKqMqDKFI=.zip (62.84 KB)
+│   │   │   │   │   │   ├── obvMaomQ9FJ5mznuTrsqHMnz7b4=.zip (3.08 KB)
+│   │   │   │   │   │   ├── pI4_HRD1BWrnXo7kSydSrGbxtp8=.zip (38.98 KB)
+│   │   │   │   │   │   ├── pR4+UMkMpyeUDma7JEOhnUf4AOg=.zip (1.79 MB)
+│   │   │   │   │   │   ├── pT90CDJGp24y8KzgnYS9mHSY79M=.zip (85.16 KB)
+│   │   │   │   │   │   ├── qDNYegwPRTXwVRBftmXBOhYCo58=.zip (28.68 KB)
+│   │   │   │   │   │   ├── rr5aVp8lce9SVqlZD2M5HbugCHo=.zip (1.85 KB)
+│   │   │   │   │   │   ├── t8ew+ZHplf5sK9U24gBHUuLygm4=.zip (185.54 KB)
+│   │   │   │   │   │   ├── tio2Po97kGeYaaCtLMIGNUxyV9M=.zip (48.89 KB)
+│   │   │   │   │   │   ├── tw5EKweHduEP0GxYjVtTYjD_Tpc=.zip (6.16 KB)
+│   │   │   │   │   │   ├── twFy1cl3vR2uzp8JZ2163TyMJ10=.zip (4.20 KB)
+│   │   │   │   │   │   ├── uuCaXPQtIzwDJnRW_U1mbnuJ7HY=.zip (15.65 KB)
+│   │   │   │   │   │   ├── woClMmmlELkNDp+FcDjtLAqgs5w=.zip (70.55 KB)
+│   │   │   │   │   │   ├── x3xplqkZzA+N2Xqm790na4GRYN4=.zip (11.38 KB)
+│   │   │   │   │   │   ├── xgETOi3+c20UIdm9PqH2QeMEYoo=.zip (5.77 KB)
+│   │   │   │   │   │   ├── xhGbbmvpOzFX60N+59XiNHBN7Gw=.zip (353.00 B)
+│   │   │   │   │   │   ├── y8RGJEwwVvvoy0kYMS_zyty8pe8=.zip (963.00 B)
+│   │   │   │   │   │   ├── yl9E0Gsn9qPDAwEDAm3cpebygag=.zip (189.36 KB)
+│   │   │   │   ├── mergeDebugAssets/
+│   │   │   │   │   ├── merger.xml (1.42 KB)
+│   │   │   │   ├── mergeDebugJniLibFolders/
+│   │   │   │   │   ├── merger.xml (432.00 B)
+│   │   │   │   ├── mergeDebugShaders/
+│   │   │   │   │   ├── merger.xml (432.00 B)
+│   │   │   │   ├── packageDebug/
+│   │   │   │   │   ├── tmp/
+│   │   │   │   │   │   ├── debug/
+│   │   │   │   │   │   │   ├── dex-renamer-state.txt (618.00 B)
+│   │   │   │   │   │   │   ├── zip-cache/
+│   │   │   │   │   │   │   │   ├── androidResources (75.84 KB)
+│   │   │   │   │   │   │   │   ├── javaResources0 (6.35 KB)
+│   │   │   ├── java_res/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugJavaRes/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── META-INF/
+│   │   │   │   │   │   │   │   ├── app_debug.kotlin_module (81.00 B)
+│   │   │   ├── linked_resources_binary_format/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugResources/
+│   │   │   │   │   │   ├── linked-resources-binary-format-debug.ap_ (1.81 MB)
+│   │   │   │   │   │   ├── output-metadata.json (443.00 B)
+│   │   │   ├── local_only_symbol_list/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── parseDebugLocalResources/
+│   │   │   │   │   │   ├── R-def.txt (10.88 KB)
+│   │   │   ├── manifest_merge_blame_file/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugMainManifest/
+│   │   │   │   │   │   ├── manifest-merger-blame-debug-report.txt (19.57 KB)
+│   │   │   ├── merged_java_res/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeDebugJavaResource/
+│   │   │   │   │   │   ├── base.jar (26.61 KB)
+│   │   │   ├── merged_manifest/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugMainManifest/
+│   │   │   │   │   │   ├── AndroidManifest.xml (6.11 KB)
+│   │   │   ├── merged_manifests/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugManifest/
+│   │   │   │   │   │   ├── AndroidManifest.xml (6.11 KB)
+│   │   │   │   │   │   ├── output-metadata.json (408.00 B)
+│   │   │   ├── merged_native_libs/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeDebugNativeLibs/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── lib/
+│   │   │   │   │   │   │   │   ├── arm64-v8a/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (5.95 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (28.33 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (16.39 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (4.72 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (3.60 MB)
+│   │   │   │   │   │   │   │   ├── armeabi-v7a/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (3.98 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (19.90 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (9.96 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (3.36 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (2.57 MB)
+│   │   │   │   │   │   │   │   ├── x86/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (5.28 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (37.39 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (35.01 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (3.62 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (4.30 MB)
+│   │   │   │   │   │   │   │   ├── x86_64/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (6.08 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (46.98 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (49.77 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (4.81 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (4.67 MB)
+│   │   │   ├── merged_res/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeDebugResources/
+│   │   │   │   │   │   ├── drawable_button_delete.xml.flat (380.00 B)
+│   │   │   │   │   │   ├── drawable_button_gallery.xml.flat (384.00 B)
+│   │   │   │   │   │   ├── drawable_button_normal.xml.flat (380.00 B)
+│   │   │   │   │   │   ├── drawable_button_rounded.xml.flat (452.00 B)
+│   │   │   │   │   │   ├── drawable_comparison_image_border.xml.flat (552.00 B)
+│   │   │   │   │   │   ├── drawable_comparison_image_border_current.xml.flat (568.00 B)
+│   │   │   │   │   │   ├── drawable_detection_status_button_background.xml.flat (1.23 KB)
+│   │   │   │   │   │   ├── drawable_detection_status_button_background_info.xml.flat (652.00 B)
+│   │   │   │   │   │   ├── drawable_detection_status_button_background_warning.xml.flat (660.00 B)
+│   │   │   │   │   │   ├── drawable_ic_analysis_history.png.flat (52.34 KB)
+│   │   │   │   │   │   ├── drawable_ic_camera.png.flat (40.02 KB)
+│   │   │   │   │   │   ├── drawable_ic_launcher_source.jpg.flat (73.29 KB)
+│   │   │   │   │   │   ├── drawable_ic_photo_history.png.flat (21.27 KB)
+│   │   │   │   │   │   ├── drawable_image_placeholder.xml.flat (372.00 B)
+│   │   │   │   │   │   ├── drawable_welcome_logo.jpg.flat (80.06 KB)
+│   │   │   │   │   │   ├── layout_activity_analysis.xml.flat (12.79 KB)
+│   │   │   │   │   │   ├── layout_activity_camera.xml.flat (7.18 KB)
+│   │   │   │   │   │   ├── layout_activity_history.xml.flat (5.34 KB)
+│   │   │   │   │   │   ├── layout_activity_history_analysis.xml.flat (5.68 KB)
+│   │   │   │   │   │   ├── layout_activity_home.xml.flat (15.75 KB)
+│   │   │   │   │   │   ├── layout_activity_welcome.xml.flat (7.26 KB)
+│   │   │   │   │   │   ├── layout_activity_wound_group_detail.xml.flat (9.95 KB)
+│   │   │   │   │   │   ├── layout_dialog_add_wound_group.xml.flat (2.17 KB)
+│   │   │   │   │   │   ├── layout_dialog_analysis_detail.xml.flat (2.76 KB)
+│   │   │   │   │   │   ├── layout_dialog_comparison.xml.flat (7.33 KB)
+│   │   │   │   │   │   ├── layout_dialog_comparison_result.xml.flat (12.31 KB)
+│   │   │   │   │   │   ├── layout_dialog_forgot_password.xml.flat (1.70 KB)
+│   │   │   │   │   │   ├── layout_dialog_login.xml.flat (3.12 KB)
+│   │   │   │   │   │   ├── layout_dialog_register.xml.flat (4.02 KB)
+│   │   │   │   │   │   ├── layout_dialog_wound_size_chart.xml.flat (2.95 KB)
+│   │   │   │   │   │   ├── layout_grid_item_image.xml.flat (964.00 B)
+│   │   │   │   │   │   ├── layout_item_analysis_group.xml.flat (7.48 KB)
+│   │   │   │   │   │   ├── layout_item_analysis_record.xml.flat (4.99 KB)
+│   │   │   │   │   │   ├── values-af_values-af.arsc.flat (8.27 KB)
+│   │   │   │   │   │   ├── values-am_values-am.arsc.flat (9.39 KB)
+│   │   │   │   │   │   ├── values-ar_values-ar.arsc.flat (9.70 KB)
+│   │   │   │   │   │   ├── values-as_values-as.arsc.flat (9.21 KB)
+│   │   │   │   │   │   ├── values-az_values-az.arsc.flat (8.57 KB)
+│   │   │   │   │   │   ├── values-b+es+419_values-b+es+419.arsc.flat (6.54 KB)
+│   │   │   │   │   │   ├── values-b+sr+Latn_values-b+sr+Latn.arsc.flat (9.13 KB)
+│   │   │   │   │   │   ├── values-be_values-be.arsc.flat (10.12 KB)
+│   │   │   │   │   │   ├── values-bg_values-bg.arsc.flat (10.10 KB)
+│   │   │   │   │   │   ├── values-bn_values-bn.arsc.flat (11.05 KB)
+│   │   │   │   │   │   ├── values-bs_values-bs.arsc.flat (8.59 KB)
+│   │   │   │   │   │   ├── values-ca_values-ca.arsc.flat (8.68 KB)
+│   │   │   │   │   │   ├── values-cs_values-cs.arsc.flat (8.63 KB)
+│   │   │   │   │   │   ├── values-da_values-da.arsc.flat (8.30 KB)
+│   │   │   │   │   │   ├── values-de_values-de.arsc.flat (8.58 KB)
+│   │   │   │   │   │   ├── values-el_values-el.arsc.flat (10.27 KB)
+│   │   │   │   │   │   ├── values-en-rAU_values-en-rAU.arsc.flat (2.64 KB)
+│   │   │   │   │   │   ├── values-en-rCA_values-en-rCA.arsc.flat (2.64 KB)
+│   │   │   │   │   │   ├── values-en-rGB_values-en-rGB.arsc.flat (8.53 KB)
+│   │   │   │   │   │   ├── values-en-rIN_values-en-rIN.arsc.flat (2.64 KB)
+│   │   │   │   │   │   ├── values-en-rXC_values-en-rXC.arsc.flat (13.63 KB)
+│   │   │   │   │   │   ├── values-en_values-en.arsc.flat (20.46 KB)
+│   │   │   │   │   │   ├── values-es-rUS_values-es-rUS.arsc.flat (8.96 KB)
+│   │   │   │   │   │   ├── values-es_values-es.arsc.flat (8.66 KB)
+│   │   │   │   │   │   ├── values-et_values-et.arsc.flat (8.46 KB)
+│   │   │   │   │   │   ├── values-eu_values-eu.arsc.flat (8.55 KB)
+│   │   │   │   │   │   ├── values-fa_values-fa.arsc.flat (9.41 KB)
+│   │   │   │   │   │   ├── values-fi_values-fi.arsc.flat (8.41 KB)
+│   │   │   │   │   │   ├── values-fr-rCA_values-fr-rCA.arsc.flat (9.08 KB)
+│   │   │   │   │   │   ├── values-fr_values-fr.arsc.flat (8.69 KB)
+│   │   │   │   │   │   ├── values-gl_values-gl.arsc.flat (8.73 KB)
+│   │   │   │   │   │   ├── values-gu_values-gu.arsc.flat (10.73 KB)
+│   │   │   │   │   │   ├── values-h320dp-port-v13_values-h320dp-port-v13.arsc.flat (296.00 B)
+│   │   │   │   │   │   ├── values-h360dp-land-v13_values-h360dp-land-v13.arsc.flat (804.00 B)
+│   │   │   │   │   │   ├── values-h480dp-land-v13_values-h480dp-land-v13.arsc.flat (804.00 B)
+│   │   │   │   │   │   ├── values-h550dp-port-v13_values-h550dp-port-v13.arsc.flat (296.00 B)
+│   │   │   │   │   │   ├── values-h720dp-v13_values-h720dp-v13.arsc.flat (288.00 B)
+│   │   │   │   │   │   ├── values-hdpi-v4_values-hdpi-v4.arsc.flat (488.00 B)
+│   │   │   │   │   │   ├── values-hi_values-hi.arsc.flat (11.02 KB)
+│   │   │   │   │   │   ├── values-hr_values-hr.arsc.flat (8.60 KB)
+│   │   │   │   │   │   ├── values-hu_values-hu.arsc.flat (8.70 KB)
+│   │   │   │   │   │   ├── values-hy_values-hy.arsc.flat (9.79 KB)
+│   │   │   │   │   │   ├── values-in_values-in.arsc.flat (8.37 KB)
+│   │   │   │   │   │   ├── values-is_values-is.arsc.flat (8.37 KB)
+│   │   │   │   │   │   ├── values-it_values-it.arsc.flat (8.56 KB)
+│   │   │   │   │   │   ├── values-iw_values-iw.arsc.flat (9.11 KB)
+│   │   │   │   │   │   ├── values-ja_values-ja.arsc.flat (8.68 KB)
+│   │   │   │   │   │   ├── values-ka_values-ka.arsc.flat (11.20 KB)
+│   │   │   │   │   │   ├── values-kk_values-kk.arsc.flat (9.63 KB)
+│   │   │   │   │   │   ├── values-km_values-km.arsc.flat (11.23 KB)
+│   │   │   │   │   │   ├── values-kn_values-kn.arsc.flat (11.57 KB)
+│   │   │   │   │   │   ├── values-ko_values-ko.arsc.flat (8.46 KB)
+│   │   │   │   │   │   ├── values-ky_values-ky.arsc.flat (9.92 KB)
+│   │   │   │   │   │   ├── values-land_values-land.arsc.flat (3.06 KB)
+│   │   │   │   │   │   ├── values-large-v4_values-large-v4.arsc.flat (1.40 KB)
+│   │   │   │   │   │   ├── values-ldltr-v21_values-ldltr-v21.arsc.flat (344.00 B)
+│   │   │   │   │   │   ├── values-ldrtl-v17_values-ldrtl-v17.arsc.flat (484.00 B)
+│   │   │   │   │   │   ├── values-lo_values-lo.arsc.flat (10.75 KB)
+│   │   │   │   │   │   ├── values-lt_values-lt.arsc.flat (8.86 KB)
+│   │   │   │   │   │   ├── values-lv_values-lv.arsc.flat (8.93 KB)
+│   │   │   │   │   │   ├── values-mk_values-mk.arsc.flat (9.88 KB)
+│   │   │   │   │   │   ├── values-ml_values-ml.arsc.flat (12.03 KB)
+│   │   │   │   │   │   ├── values-mn_values-mn.arsc.flat (9.73 KB)
+│   │   │   │   │   │   ├── values-mr_values-mr.arsc.flat (10.80 KB)
+│   │   │   │   │   │   ├── values-ms_values-ms.arsc.flat (8.39 KB)
+│   │   │   │   │   │   ├── values-my_values-my.arsc.flat (11.68 KB)
+│   │   │   │   │   │   ├── values-nb_values-nb.arsc.flat (8.18 KB)
+│   │   │   │   │   │   ├── values-ne_values-ne.arsc.flat (11.34 KB)
+│   │   │   │   │   │   ├── values-night-v8_values-night-v8.arsc.flat (5.37 KB)
+│   │   │   │   │   │   ├── values-nl_values-nl.arsc.flat (8.47 KB)
+│   │   │   │   │   │   ├── values-or_values-or.arsc.flat (9.27 KB)
+│   │   │   │   │   │   ├── values-pa_values-pa.arsc.flat (10.42 KB)
+│   │   │   │   │   │   ├── values-pl_values-pl.arsc.flat (8.65 KB)
+│   │   │   │   │   │   ├── values-port_values-port.arsc.flat (256.00 B)
+│   │   │   │   │   │   ├── values-pt-rBR_values-pt-rBR.arsc.flat (8.93 KB)
+│   │   │   │   │   │   ├── values-pt-rPT_values-pt-rPT.arsc.flat (8.96 KB)
+│   │   │   │   │   │   ├── values-pt_values-pt.arsc.flat (2.64 KB)
+│   │   │   │   │   │   ├── values-ro_values-ro.arsc.flat (8.67 KB)
+│   │   │   │   │   │   ├── values-ru_values-ru.arsc.flat (10.01 KB)
+│   │   │   │   │   │   ├── values-si_values-si.arsc.flat (10.78 KB)
+│   │   │   │   │   │   ├── values-sk_values-sk.arsc.flat (8.64 KB)
+│   │   │   │   │   │   ├── values-sl_values-sl.arsc.flat (8.59 KB)
+│   │   │   │   │   │   ├── values-small-v4_values-small-v4.arsc.flat (496.00 B)
+│   │   │   │   │   │   ├── values-sq_values-sq.arsc.flat (8.57 KB)
+│   │   │   │   │   │   ├── values-sr_values-sr.arsc.flat (9.82 KB)
+│   │   │   │   │   │   ├── values-sv_values-sv.arsc.flat (8.36 KB)
+│   │   │   │   │   │   ├── values-sw600dp-v13_values-sw600dp-v13.arsc.flat (1.68 KB)
+│   │   │   │   │   │   ├── values-sw_values-sw.arsc.flat (8.50 KB)
+│   │   │   │   │   │   ├── values-ta_values-ta.arsc.flat (12.01 KB)
+│   │   │   │   │   │   ├── values-te_values-te.arsc.flat (11.65 KB)
+│   │   │   │   │   │   ├── values-th_values-th.arsc.flat (10.57 KB)
+│   │   │   │   │   │   ├── values-tl_values-tl.arsc.flat (8.67 KB)
+│   │   │   │   │   │   ├── values-tr_values-tr.arsc.flat (8.44 KB)
+│   │   │   │   │   │   ├── values-uk_values-uk.arsc.flat (9.91 KB)
+│   │   │   │   │   │   ├── values-ur_values-ur.arsc.flat (9.57 KB)
+│   │   │   │   │   │   ├── values-uz_values-uz.arsc.flat (8.48 KB)
+│   │   │   │   │   │   ├── values-v16_values-v16.arsc.flat (412.00 B)
+│   │   │   │   │   │   ├── values-v17_values-v17.arsc.flat (3.61 KB)
+│   │   │   │   │   │   ├── values-v18_values-v18.arsc.flat (248.00 B)
+│   │   │   │   │   │   ├── values-v21_values-v21.arsc.flat (39.71 KB)
+│   │   │   │   │   │   ├── values-v22_values-v22.arsc.flat (936.00 B)
+│   │   │   │   │   │   ├── values-v23_values-v23.arsc.flat (5.61 KB)
+│   │   │   │   │   │   ├── values-v24_values-v24.arsc.flat (1.75 KB)
+│   │   │   │   │   │   ├── values-v25_values-v25.arsc.flat (584.00 B)
+│   │   │   │   │   │   ├── values-v26_values-v26.arsc.flat (1.03 KB)
+│   │   │   │   │   │   ├── values-v28_values-v28.arsc.flat (1.77 KB)
+│   │   │   │   │   │   ├── values-v31_values-v31.arsc.flat (44.93 KB)
+│   │   │   │   │   │   ├── values-v34_values-v34.arsc.flat (9.86 KB)
+│   │   │   │   │   │   ├── values-vi_values-vi.arsc.flat (8.80 KB)
+│   │   │   │   │   │   ├── values-w320dp-land-v13_values-w320dp-land-v13.arsc.flat (348.00 B)
+│   │   │   │   │   │   ├── values-w360dp-port-v13_values-w360dp-port-v13.arsc.flat (736.00 B)
+│   │   │   │   │   │   ├── values-w400dp-port-v13_values-w400dp-port-v13.arsc.flat (732.00 B)
+│   │   │   │   │   │   ├── values-w600dp-land-v13_values-w600dp-land-v13.arsc.flat (288.00 B)
+│   │   │   │   │   │   ├── values-watch-v20_values-watch-v20.arsc.flat (728.00 B)
+│   │   │   │   │   │   ├── values-watch-v21_values-watch-v21.arsc.flat (904.00 B)
+│   │   │   │   │   │   ├── values-xlarge-v4_values-xlarge-v4.arsc.flat (584.00 B)
+│   │   │   │   │   │   ├── values-zh-rCN_values-zh-rCN.arsc.flat (8.62 KB)
+│   │   │   │   │   │   ├── values-zh-rHK_values-zh-rHK.arsc.flat (8.63 KB)
+│   │   │   │   │   │   ├── values-zh-rTW_values-zh-rTW.arsc.flat (8.63 KB)
+│   │   │   │   │   │   ├── values-zu_values-zu.arsc.flat (8.55 KB)
+│   │   │   │   │   │   ├── values_values.arsc.flat (900.46 KB)
+│   │   │   │   │   │   ├── xml_backup_rules.xml.flat (152.00 B)
+│   │   │   │   │   │   ├── xml_data_extraction_rules.xml.flat (196.00 B)
+│   │   │   │   │   │   ├── xml_file_paths.xml.flat (380.00 B)
+│   │   │   ├── merged_res_blame_folder/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mergeDebugResources/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── multi-v2/
+│   │   │   │   │   │   │   │   ├── mergeDebugResources.json (837.87 KB)
+│   │   │   │   │   │   │   │   ├── values-af.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-am.json (6.75 KB)
+│   │   │   │   │   │   │   │   ├── values-ar.json (6.81 KB)
+│   │   │   │   │   │   │   │   ├── values-as.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-az.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-b+es+419.json (2.26 KB)
+│   │   │   │   │   │   │   │   ├── values-b+sr+Latn.json (6.85 KB)
+│   │   │   │   │   │   │   │   ├── values-be.json (6.81 KB)
+│   │   │   │   │   │   │   │   ├── values-bg.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-bn.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-bs.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-ca.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-cs.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-da.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-de.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-el.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-en-rAU.json (2.86 KB)
+│   │   │   │   │   │   │   │   ├── values-en-rCA.json (2.86 KB)
+│   │   │   │   │   │   │   │   ├── values-en-rGB.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-en-rIN.json (2.86 KB)
+│   │   │   │   │   │   │   │   ├── values-en-rXC.json (2.93 KB)
+│   │   │   │   │   │   │   │   ├── values-en.json (11.13 KB)
+│   │   │   │   │   │   │   │   ├── values-es-rUS.json (6.82 KB)
+│   │   │   │   │   │   │   │   ├── values-es.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-et.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-eu.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-fa.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-fi.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-fr-rCA.json (6.83 KB)
+│   │   │   │   │   │   │   │   ├── values-fr.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-gl.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-gu.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-h320dp-port-v13.json (730.00 B)
+│   │   │   │   │   │   │   │   ├── values-h360dp-land-v13.json (851.00 B)
+│   │   │   │   │   │   │   │   ├── values-h480dp-land-v13.json (851.00 B)
+│   │   │   │   │   │   │   │   ├── values-h550dp-port-v13.json (730.00 B)
+│   │   │   │   │   │   │   │   ├── values-h720dp-v13.json (710.00 B)
+│   │   │   │   │   │   │   │   ├── values-hdpi-v4.json (739.00 B)
+│   │   │   │   │   │   │   │   ├── values-hi.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-hr.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-hu.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-hy.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-in.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-is.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-it.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-iw.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-ja.json (6.74 KB)
+│   │   │   │   │   │   │   │   ├── values-ka.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-kk.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-km.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-kn.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-ko.json (6.74 KB)
+│   │   │   │   │   │   │   │   ├── values-ky.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-land.json (2.41 KB)
+│   │   │   │   │   │   │   │   ├── values-large-v4.json (1.67 KB)
+│   │   │   │   │   │   │   │   ├── values-ldltr-v21.json (707.00 B)
+│   │   │   │   │   │   │   │   ├── values-ldrtl-v17.json (723.00 B)
+│   │   │   │   │   │   │   │   ├── values-lo.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-lt.json (6.81 KB)
+│   │   │   │   │   │   │   │   ├── values-lv.json (6.83 KB)
+│   │   │   │   │   │   │   │   ├── values-mk.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-ml.json (6.81 KB)
+│   │   │   │   │   │   │   │   ├── values-mn.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-mr.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-ms.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-my.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-nb.json (6.76 KB)
+│   │   │   │   │   │   │   │   ├── values-ne.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-night-v8.json (3.87 KB)
+│   │   │   │   │   │   │   │   ├── values-nl.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-or.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-pa.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-pl.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-port.json (686.00 B)
+│   │   │   │   │   │   │   │   ├── values-pt-rBR.json (6.82 KB)
+│   │   │   │   │   │   │   │   ├── values-pt-rPT.json (6.82 KB)
+│   │   │   │   │   │   │   │   ├── values-pt.json (2.84 KB)
+│   │   │   │   │   │   │   │   ├── values-ro.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-ru.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-si.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-sk.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-sl.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-small-v4.json (747.00 B)
+│   │   │   │   │   │   │   │   ├── values-sq.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values-sr.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-sv.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-sw.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-sw600dp-v13.json (2.06 KB)
+│   │   │   │   │   │   │   │   ├── values-ta.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-te.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-th.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-tl.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-tr.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-uk.json (6.80 KB)
+│   │   │   │   │   │   │   │   ├── values-ur.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-uz.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-v16.json (723.00 B)
+│   │   │   │   │   │   │   │   ├── values-v17.json (1.02 KB)
+│   │   │   │   │   │   │   │   ├── values-v18.json (681.00 B)
+│   │   │   │   │   │   │   │   ├── values-v21.json (10.39 KB)
+│   │   │   │   │   │   │   │   ├── values-v22.json (775.00 B)
+│   │   │   │   │   │   │   │   ├── values-v23.json (2.99 KB)
+│   │   │   │   │   │   │   │   ├── values-v24.json (1.77 KB)
+│   │   │   │   │   │   │   │   ├── values-v25.json (774.00 B)
+│   │   │   │   │   │   │   │   ├── values-v26.json (813.00 B)
+│   │   │   │   │   │   │   │   ├── values-v28.json (2.39 KB)
+│   │   │   │   │   │   │   │   ├── values-v31.json (5.59 KB)
+│   │   │   │   │   │   │   │   ├── values-v34.json (2.24 KB)
+│   │   │   │   │   │   │   │   ├── values-vi.json (6.78 KB)
+│   │   │   │   │   │   │   │   ├── values-w320dp-land-v13.json (745.00 B)
+│   │   │   │   │   │   │   │   ├── values-w360dp-port-v13.json (835.00 B)
+│   │   │   │   │   │   │   │   ├── values-w400dp-port-v13.json (835.00 B)
+│   │   │   │   │   │   │   │   ├── values-w600dp-land-v13.json (730.00 B)
+│   │   │   │   │   │   │   │   ├── values-watch-v20.json (782.00 B)
+│   │   │   │   │   │   │   │   ├── values-watch-v21.json (783.00 B)
+│   │   │   │   │   │   │   │   ├── values-xlarge-v4.json (781.00 B)
+│   │   │   │   │   │   │   │   ├── values-zh-rCN.json (6.77 KB)
+│   │   │   │   │   │   │   │   ├── values-zh-rHK.json (6.76 KB)
+│   │   │   │   │   │   │   │   ├── values-zh-rTW.json (6.76 KB)
+│   │   │   │   │   │   │   │   ├── values-zu.json (6.79 KB)
+│   │   │   │   │   │   │   │   ├── values.json (217.86 KB)
+│   │   │   │   │   │   │   ├── single/
+│   │   │   │   │   │   │   │   ├── mergeDebugResources.json (7.17 KB)
+│   │   │   ├── navigation_json/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── extractDeepLinksDebug/
+│   │   │   │   │   │   ├── navigation.json (2.00 B)
+│   │   │   ├── nested_resources_validation_report/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── generateDebugResources/
+│   │   │   │   │   │   ├── nestedResourcesValidationReport.txt (15.00 B)
+│   │   │   ├── packaged_manifests/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugManifestForPackage/
+│   │   │   │   │   │   ├── AndroidManifest.xml (6.11 KB)
+│   │   │   │   │   │   ├── output-metadata.json (410.00 B)
+│   │   │   ├── packaged_res/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── packageDebugResources/
+│   │   │   │   │   │   ├── drawable/
+│   │   │   │   │   │   │   ├── button_delete.xml (230.00 B)
+│   │   │   │   │   │   │   ├── button_gallery.xml (230.00 B)
+│   │   │   │   │   │   │   ├── button_normal.xml (248.00 B)
+│   │   │   │   │   │   │   ├── button_rounded.xml (224.00 B)
+│   │   │   │   │   │   │   ├── comparison_image_border.xml (272.00 B)
+│   │   │   │   │   │   │   ├── comparison_image_border_current.xml (272.00 B)
+│   │   │   │   │   │   │   ├── detection_status_button_background.xml (751.00 B)
+│   │   │   │   │   │   │   ├── detection_status_button_background_info.xml (284.00 B)
+│   │   │   │   │   │   │   ├── detection_status_button_background_warning.xml (284.00 B)
+│   │   │   │   │   │   │   ├── ic_analysis_history.png (52.19 KB)
+│   │   │   │   │   │   │   ├── ic_camera.png (39.90 KB)
+│   │   │   │   │   │   │   ├── ic_launcher_source.jpg (73.15 KB)
+│   │   │   │   │   │   │   ├── ic_photo_history.png (21.14 KB)
+│   │   │   │   │   │   │   ├── image_placeholder.xml (186.00 B)
+│   │   │   │   │   │   │   ├── welcome_logo.jpg (79.93 KB)
+│   │   │   │   │   │   ├── layout/
+│   │   │   │   │   │   │   ├── activity_analysis.xml (7.95 KB)
+│   │   │   │   │   │   │   ├── activity_camera.xml (4.40 KB)
+│   │   │   │   │   │   │   ├── activity_history.xml (3.15 KB)
+│   │   │   │   │   │   │   ├── activity_history_analysis.xml (3.31 KB)
+│   │   │   │   │   │   │   ├── activity_home.xml (11.67 KB)
+│   │   │   │   │   │   │   ├── activity_welcome.xml (4.25 KB)
+│   │   │   │   │   │   │   ├── activity_wound_group_detail.xml (6.28 KB)
+│   │   │   │   │   │   │   ├── dialog_add_wound_group.xml (1.43 KB)
+│   │   │   │   │   │   │   ├── dialog_analysis_detail.xml (1.66 KB)
+│   │   │   │   │   │   │   ├── dialog_comparison.xml (4.68 KB)
+│   │   │   │   │   │   │   ├── dialog_comparison_result.xml (9.72 KB)
+│   │   │   │   │   │   │   ├── dialog_forgot_password.xml (1.06 KB)
+│   │   │   │   │   │   │   ├── dialog_login.xml (1.97 KB)
+│   │   │   │   │   │   │   ├── dialog_register.xml (2.71 KB)
+│   │   │   │   │   │   │   ├── dialog_wound_size_chart.xml (1.71 KB)
+│   │   │   │   │   │   │   ├── grid_item_image.xml (523.00 B)
+│   │   │   │   │   │   │   ├── item_analysis_group.xml (5.08 KB)
+│   │   │   │   │   │   │   ├── item_analysis_record.xml (3.32 KB)
+│   │   │   │   │   │   ├── values/
+│   │   │   │   │   │   │   ├── values.xml (21.01 KB)
+│   │   │   │   │   │   ├── values-en/
+│   │   │   │   │   │   │   ├── values-en.xml (20.71 KB)
+│   │   │   │   │   │   ├── values-night-v8/
+│   │   │   │   │   │   │   ├── values-night-v8.xml (185.00 B)
+│   │   │   │   │   │   ├── xml/
+│   │   │   │   │   │   │   ├── backup_rules.xml (478.00 B)
+│   │   │   │   │   │   │   ├── data_extraction_rules.xml (551.00 B)
+│   │   │   │   │   │   │   ├── file_paths.xml (266.00 B)
+│   │   │   ├── project_dex_archive/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── dexBuilderDebug/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── 1b67c0e1c3352256ce6b896895a2ef9da9f5ba3db4335d4a0a93bd5bd6de869a_0.jar (29.05 KB)
+│   │   │   │   │   │   │   ├── 1b67c0e1c3352256ce6b896895a2ef9da9f5ba3db4335d4a0a93bd5bd6de869a_1.jar (33.39 KB)
+│   │   │   │   │   │   │   ├── 1b67c0e1c3352256ce6b896895a2ef9da9f5ba3db4335d4a0a93bd5bd6de869a_2.jar (21.10 KB)
+│   │   │   │   │   │   │   ├── 1b67c0e1c3352256ce6b896895a2ef9da9f5ba3db4335d4a0a93bd5bd6de869a_3.jar (89.60 KB)
+│   │   │   │   │   │   │   ├── com/
+│   │   │   │   │   │   │   │   ├── example/
+│   │   │   │   │   │   │   │   │   ├── topics_diabetes/
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$CircleInfo.dex (4.00 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$DisplayMode.dex (2.43 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$Region.dex (3.28 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$WhenMappings.dex (1.47 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$WoundGroup.dex (4.45 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$analyzeImage$1$multiResult$1.dex (2.27 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$analyzeImage$1.dex (21.36 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$calculateCalibrationFactor$$inlined$sortedByDescending$1.dex (2.57 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$continueAnalysisWithManualMarking$1$multiResult$1.dex (2.33 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$continueAnalysisWithManualMarking$1$pixelCount$1.dex (3.44 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$continueAnalysisWithManualMarking$1.dex (10.30 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$detectGreenCircles$2.dex (7.58 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$initializeGTModel$1.dex (5.06 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$loadWoundGroups$$inlined$sortedByDescending$1.dex (2.43 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$recountGreenPixelsInCircle$2$GreenRange.dex (4.00 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$recountGreenPixelsInCircle$2.dex (7.98 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$setupDisplayModeSpinner$1.dex (2.39 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$setupModelSelector$2.dex (3.68 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$showSingleModelResult$1.dex (4.95 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity$updateGroupImageCount$1.dex (2.31 KB)
+│   │   │   │   │   │   │   │   │   │   ├── AnalysisActivity.dex (62.60 KB)
+│   │   │   │   │   │   │   │   │   │   ├── BaseActivity.dex (1.47 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CameraActivity$Companion.dex (1.54 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CameraActivity$setupBackPressedHandler$1.dex (2.02 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CameraActivity$startCamera$1$imageAnalyzer$1$1.dex (3.32 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CameraActivity$takePhoto$2.dex (2.70 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CameraActivity$updateWoundGroupLastUpdated$1.dex (2.32 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CameraActivity.dex (33.84 KB)
+│   │   │   │   │   │   │   │   │   │   ├── CircleCandidate.dex (4.28 KB)
+│   │   │   │   │   │   │   │   │   │   ├── DetectionResult.dex (5.45 KB)
+│   │   │   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer$Companion$detectGreenCirclesFromBitmap$analyzer$1.dex (2.15 KB)
+│   │   │   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer$Companion.dex (2.64 KB)
+│   │   │   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer$intelligentCircleSelection$$inlined$sortedByDescending$1.dex (2.62 KB)
+│   │   │   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer.dex (27.08 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenCircleCalibration$AreaMeasurement.dex (4.35 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenCircleCalibration$CalibrationInfo.dex (4.72 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenCircleCalibration$Companion.dex (1.45 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenCircleCalibration$ValidationResult.dex (3.64 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenCircleCalibration.dex (10.50 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenCircleCalibrationKt.dex (3.42 KB)
+│   │   │   │   │   │   │   │   │   │   ├── GreenRange.dex (3.46 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryActivity$Companion.dex (1.32 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryActivity$loadHistoryImages$$inlined$sortedByDescending$1.dex (2.42 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryActivity.dex (15.11 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$AnalysisRecordData.dex (4.61 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$Companion.dex (1.36 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$WoundGroup.dex (4.48 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$WoundGroupAdapter$WoundGroupViewHolder.dex (3.45 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$WoundGroupAdapter.dex (8.31 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$createTrendSummaryPage$$inlined$sortedBy$1.dex (2.53 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$exportWoundGroupToPdf$1$pdfFile$1.dex (3.23 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$exportWoundGroupToPdf$1.dex (4.68 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$loadAnalysisRecordsForExport$$inlined$sortedByDescending$1.dex (2.57 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$loadWoundGroups$$inlined$sortByDescending$1.dex (2.44 KB)
+│   │   │   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity.dex (35.82 KB)
+│   │   │   │   │   │   │   │   │   │   ├── Home.dex (5.06 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ImageAdapter$OnImageDeleteListener.dex (1.07 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ImageAdapter$ViewHolder.dex (1.88 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ImageAdapter.dex (9.39 KB)
+│   │   │   │   │   │   │   │   │   │   ├── LanguageHelper.dex (3.02 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ModelManager$Companion.dex (1.29 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ModelManager$ModelConfig.dex (5.87 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ModelManager$initializeModels$2.dex (5.01 KB)
+│   │   │   │   │   │   │   │   │   │   ├── ModelManager.dex (11.69 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelCalibrationHelper$IntegratedAnalysisReport.dex (5.26 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelCalibrationHelper.dex (8.67 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$Companion.dex (1.32 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$MultiModelResult.dex (4.91 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$OverallStatistics.dex (3.78 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$Statistics.dex (4.05 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$TissueResult.dex (5.61 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$initializeModels$2.dex (4.04 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$runMultiModelInference$2.dex (2.27 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper$runMultiModelInferenceWithProgress$2.dex (14.32 KB)
+│   │   │   │   │   │   │   │   │   │   ├── MultiModelHelper.dex (18.86 KB)
+│   │   │   │   │   │   │   │   │   │   ├── Region.dex (3.05 KB)
+│   │   │   │   │   │   │   │   │   │   ├── SimpleDetection.dex (2.93 KB)
+│   │   │   │   │   │   │   │   │   │   ├── Welcome.dex (15.74 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$AnalysisRecord.dex (4.99 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$AnalysisRecordAdapter$AnalysisViewHolder.dex (2.75 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$AnalysisRecordAdapter.dex (8.16 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$ReportData.dex (2.86 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$generateEnhancedReport$$inlined$sortedBy$1.dex (2.49 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$loadAnalysisRecords$$inlined$sortByDescending$1.dex (2.46 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$setupLineChart$1$1.dex (1.99 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$setupLineChart$2$1.dex (2.13 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$setupLineChart$dataSet$1$1.dex (2.15 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$showWoundSizeChart$$inlined$sortedBy$1.dex (2.43 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$updateGroupAnalysisCount$1.dex (2.33 KB)
+│   │   │   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity.dex (48.15 KB)
+│   │   │   ├── runtime_symbol_list/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugResources/
+│   │   │   │   │   │   ├── R.txt (398.26 KB)
+│   │   │   ├── signing_config_versions/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── writeDebugSigningConfigVersions/
+│   │   │   │   │   │   ├── signing-config-versions.json (96.00 B)
+│   │   │   ├── source_set_path_map/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── mapDebugSourceSetPaths/
+│   │   │   │   │   │   ├── file-map.txt (7.92 KB)
+│   │   │   ├── stable_resource_ids_file/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugResources/
+│   │   │   │   │   │   ├── stableIds.txt (497.23 KB)
+│   │   │   ├── stripped_native_libs/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── stripDebugDebugSymbols/
+│   │   │   │   │   │   ├── out/
+│   │   │   │   │   │   │   ├── lib/
+│   │   │   │   │   │   │   │   ├── arm64-v8a/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (5.95 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (28.33 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (16.39 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (4.72 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (3.60 MB)
+│   │   │   │   │   │   │   │   ├── armeabi-v7a/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (3.98 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (19.90 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (9.96 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (3.36 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (2.57 MB)
+│   │   │   │   │   │   │   │   ├── x86/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (5.28 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (37.39 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (35.01 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (3.62 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (4.30 MB)
+│   │   │   │   │   │   │   │   ├── x86_64/
+│   │   │   │   │   │   │   │   │   ├── libc++_shared.so (6.08 MB)
+│   │   │   │   │   │   │   │   │   ├── libimage_processing_util_jni.so (46.98 KB)
+│   │   │   │   │   │   │   │   │   ├── libopencv_java4.so (49.77 MB)
+│   │   │   │   │   │   │   │   │   ├── libsurface_util_jni.so (4.81 KB)
+│   │   │   │   │   │   │   │   │   ├── libtensorflowlite_jni.so (4.67 MB)
+│   │   │   ├── symbol_list_with_package_name/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── processDebugResources/
+│   │   │   │   │   │   ├── package-aware-r.txt (233.74 KB)
+│   │   ├── kotlin/
+│   │   │   ├── compileDebugKotlin/
+│   │   │   │   ├── cacheable/
+│   │   │   │   │   ├── caches-jvm/
+│   │   │   │   │   │   ├── inputs/
+│   │   │   │   │   │   │   ├── source-to-output.tab (4.00 KB)
+│   │   │   │   │   │   │   ├── source-to-output.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   ├── source-to-output.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   ├── source-to-output.tab.len (8.00 B)
+│   │   │   │   │   │   │   ├── source-to-output.tab.values.at (9.51 KB)
+│   │   │   │   │   │   │   ├── source-to-output.tab_i (32.00 KB)
+│   │   │   │   │   │   │   ├── source-to-output.tab_i.len (8.00 B)
+│   │   │   │   │   │   ├── jvm/
+│   │   │   │   │   │   │   ├── kotlin/
+│   │   │   │   │   │   │   │   ├── class-attributes.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── class-attributes.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── class-attributes.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── class-attributes.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── class-attributes.tab.values.at (199.00 B)
+│   │   │   │   │   │   │   │   ├── class-attributes.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── class-attributes.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab.values.at (3.48 KB)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── class-fq-name-to-source.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── constants.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── constants.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── constants.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── constants.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── constants.tab.values.at (459.00 B)
+│   │   │   │   │   │   │   │   ├── constants.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── constants.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab.keystream (8.00 KB)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab.values.at (6.24 KB)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── internal-name-to-source.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── package-parts.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── package-parts.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── package-parts.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── package-parts.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── package-parts.tab.values.at (52.00 B)
+│   │   │   │   │   │   │   │   ├── package-parts.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── package-parts.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── proto.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── proto.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── proto.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── proto.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── proto.tab.values (13.87 KB)
+│   │   │   │   │   │   │   │   ├── proto.tab.values.at (13.69 KB)
+│   │   │   │   │   │   │   │   ├── proto.tab.values.s (3.00 B)
+│   │   │   │   │   │   │   │   ├── proto.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── proto.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab.values.at (6.15 KB)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── source-to-classes.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── subtypes.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── subtypes.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── subtypes.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── subtypes.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── subtypes.tab.values.at (941.00 B)
+│   │   │   │   │   │   │   │   ├── subtypes.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── subtypes.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── supertypes.tab (4.00 KB)
+│   │   │   │   │   │   │   │   ├── supertypes.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   │   ├── supertypes.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── supertypes.tab.len (8.00 B)
+│   │   │   │   │   │   │   │   ├── supertypes.tab.values.at (759.00 B)
+│   │   │   │   │   │   │   │   ├── supertypes.tab_i (32.00 KB)
+│   │   │   │   │   │   │   │   ├── supertypes.tab_i.len (8.00 B)
+│   │   │   │   │   │   ├── lookups/
+│   │   │   │   │   │   │   ├── counters.tab (4.00 B)
+│   │   │   │   │   │   │   ├── file-to-id.tab (4.00 KB)
+│   │   │   │   │   │   │   ├── file-to-id.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   ├── file-to-id.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   ├── file-to-id.tab.len (8.00 B)
+│   │   │   │   │   │   │   ├── file-to-id.tab.values.at (139.00 B)
+│   │   │   │   │   │   │   ├── file-to-id.tab_i (32.00 KB)
+│   │   │   │   │   │   │   ├── file-to-id.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   ├── id-to-file.tab (4.00 KB)
+│   │   │   │   │   │   │   ├── id-to-file.tab.keystream (4.00 KB)
+│   │   │   │   │   │   │   ├── id-to-file.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   ├── id-to-file.tab.len (8.00 B)
+│   │   │   │   │   │   │   ├── id-to-file.tab.values.at (1.04 KB)
+│   │   │   │   │   │   │   ├── id-to-file.tab_i (32.00 KB)
+│   │   │   │   │   │   │   ├── id-to-file.tab_i.len (8.00 B)
+│   │   │   │   │   │   │   ├── lookups.tab (132.00 KB)
+│   │   │   │   │   │   │   ├── lookups.tab.keystream (712.00 KB)
+│   │   │   │   │   │   │   ├── lookups.tab.keystream.len (8.00 B)
+│   │   │   │   │   │   │   ├── lookups.tab.len (8.00 B)
+│   │   │   │   │   │   │   ├── lookups.tab.values (15.58 KB)
+│   │   │   │   │   │   │   ├── lookups.tab.values.at (4.58 KB)
+│   │   │   │   │   │   │   ├── lookups.tab.values.s (6.00 B)
+│   │   │   │   │   │   │   ├── lookups.tab_i (160.00 KB)
+│   │   │   │   │   │   │   ├── lookups.tab_i.len (8.00 B)
+│   │   │   │   │   ├── last-build.bin (18.00 B)
+│   │   │   │   ├── classpath-snapshot/
+│   │   │   │   │   ├── shrunk-classpath-snapshot.bin (118.23 KB)
+│   │   │   │   ├── local-state/
+│   │   │   │   │   ├── build-history.bin (31.00 B)
+│   │   ├── outputs/
+│   │   │   ├── logs/
+│   │   │   │   ├── manifest-merger-debug-report.txt (65.05 KB)
+│   │   ├── tmp/
+│   │   │   ├── kotlin-classes/
+│   │   │   │   ├── debug/
+│   │   │   │   │   ├── META-INF/
+│   │   │   │   │   │   ├── app_debug.kotlin_module (81.00 B)
+│   │   │   │   │   ├── com/
+│   │   │   │   │   │   ├── example/
+│   │   │   │   │   │   │   ├── topics_diabetes/
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$CircleInfo.class (3.90 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$DisplayMode.class (2.06 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$Region.class (3.48 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$WhenMappings.class (945.00 B)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$WoundGroup.class (4.77 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$analyzeImage$1$multiResult$1.class (2.06 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$analyzeImage$1.class (20.70 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$calculateCalibrationFactor$$inlined$sortedByDescending$1.class (2.46 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$continueAnalysisWithManualMarking$1$multiResult$1.class (2.12 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$continueAnalysisWithManualMarking$1$pixelCount$1.class (3.99 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$continueAnalysisWithManualMarking$1.class (11.08 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$detectGreenCircles$2.class (9.14 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$initializeGTModel$1.class (5.39 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$loadWoundGroups$$inlined$sortedByDescending$1.class (2.36 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$recountGreenPixelsInCircle$2$GreenRange.class (3.99 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$recountGreenPixelsInCircle$2.class (9.22 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$setupDisplayModeSpinner$1.class (2.33 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$setupModelSelector$2.class (4.43 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$showSingleModelResult$1.class (5.84 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity$updateGroupImageCount$1.class (2.20 KB)
+│   │   │   │   │   │   │   │   ├── AnalysisActivity.class (72.39 KB)
+│   │   │   │   │   │   │   │   ├── BaseActivity.class (1.19 KB)
+│   │   │   │   │   │   │   │   ├── CameraActivity$Companion.class (1.11 KB)
+│   │   │   │   │   │   │   │   ├── CameraActivity$setupBackPressedHandler$1.class (1.62 KB)
+│   │   │   │   │   │   │   │   ├── CameraActivity$startCamera$1$imageAnalyzer$1$1.class (3.30 KB)
+│   │   │   │   │   │   │   │   ├── CameraActivity$takePhoto$2.class (2.65 KB)
+│   │   │   │   │   │   │   │   ├── CameraActivity$updateWoundGroupLastUpdated$1.class (2.21 KB)
+│   │   │   │   │   │   │   │   ├── CameraActivity.class (37.96 KB)
+│   │   │   │   │   │   │   │   ├── CircleCandidate.class (4.23 KB)
+│   │   │   │   │   │   │   │   ├── DetectionResult.class (5.85 KB)
+│   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer$Companion$detectGreenCirclesFromBitmap$analyzer$1.class (1.88 KB)
+│   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer$Companion.class (2.67 KB)
+│   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer$intelligentCircleSelection$$inlined$sortedByDescending$1.class (2.54 KB)
+│   │   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer.class (30.64 KB)
+│   │   │   │   │   │   │   │   ├── GreenCircleCalibration$AreaMeasurement.class (4.26 KB)
+│   │   │   │   │   │   │   │   ├── GreenCircleCalibration$CalibrationInfo.class (4.50 KB)
+│   │   │   │   │   │   │   │   ├── GreenCircleCalibration$Companion.class (1.03 KB)
+│   │   │   │   │   │   │   │   ├── GreenCircleCalibration$ValidationResult.class (3.84 KB)
+│   │   │   │   │   │   │   │   ├── GreenCircleCalibration.class (12.66 KB)
+│   │   │   │   │   │   │   │   ├── GreenCircleCalibrationKt.class (3.88 KB)
+│   │   │   │   │   │   │   │   ├── GreenRange.class (3.56 KB)
+│   │   │   │   │   │   │   │   ├── HistoryActivity$Companion.class (924.00 B)
+│   │   │   │   │   │   │   │   ├── HistoryActivity$loadHistoryImages$$inlined$sortedByDescending$1.class (2.30 KB)
+│   │   │   │   │   │   │   │   ├── HistoryActivity.class (16.39 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$AnalysisRecordData.class (5.10 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$Companion.class (958.00 B)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$WoundGroup.class (4.82 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$WoundGroupAdapter$WoundGroupViewHolder.class (3.42 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$WoundGroupAdapter.class (8.68 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$createTrendSummaryPage$$inlined$sortedBy$1.class (2.43 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$exportWoundGroupToPdf$1$pdfFile$1.class (3.95 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$exportWoundGroupToPdf$1.class (5.54 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$loadAnalysisRecordsForExport$$inlined$sortedByDescending$1.class (2.50 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity$loadWoundGroups$$inlined$sortByDescending$1.class (2.40 KB)
+│   │   │   │   │   │   │   │   ├── HistoryAnalysisActivity.class (40.07 KB)
+│   │   │   │   │   │   │   │   ├── Home.class (4.38 KB)
+│   │   │   │   │   │   │   │   ├── ImageAdapter$OnImageDeleteListener.class (571.00 B)
+│   │   │   │   │   │   │   │   ├── ImageAdapter$ViewHolder.class (1.46 KB)
+│   │   │   │   │   │   │   │   ├── ImageAdapter.class (10.06 KB)
+│   │   │   │   │   │   │   │   ├── LanguageHelper.class (3.79 KB)
+│   │   │   │   │   │   │   │   ├── ModelManager$Companion.class (898.00 B)
+│   │   │   │   │   │   │   │   ├── ModelManager$ModelConfig.class (6.22 KB)
+│   │   │   │   │   │   │   │   ├── ModelManager$initializeModels$2.class (5.99 KB)
+│   │   │   │   │   │   │   │   ├── ModelManager.class (13.95 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelCalibrationHelper$IntegratedAnalysisReport.class (6.98 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelCalibrationHelper.class (10.31 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$Companion.class (927.00 B)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$MultiModelResult.class (5.92 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$OverallStatistics.class (3.80 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$Statistics.class (3.96 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$TissueResult.class (5.80 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$initializeModels$2.class (4.63 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$runMultiModelInference$2.class (1.83 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper$runMultiModelInferenceWithProgress$2.class (17.56 KB)
+│   │   │   │   │   │   │   │   ├── MultiModelHelper.class (22.89 KB)
+│   │   │   │   │   │   │   │   ├── Region.class (3.29 KB)
+│   │   │   │   │   │   │   │   ├── SimpleDetection.class (2.83 KB)
+│   │   │   │   │   │   │   │   ├── Welcome.class (14.47 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$AnalysisRecord.class (5.56 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$AnalysisRecordAdapter$AnalysisViewHolder.class (2.63 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$AnalysisRecordAdapter.class (9.62 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$ReportData.class (2.71 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$generateEnhancedReport$$inlined$sortedBy$1.class (2.48 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$loadAnalysisRecords$$inlined$sortByDescending$1.class (2.43 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$setupLineChart$1$1.class (1.53 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$setupLineChart$2$1.class (1.68 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$setupLineChart$dataSet$1$1.class (1.70 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$showWoundSizeChart$$inlined$sortedBy$1.class (2.37 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity$updateGroupAnalysisCount$1.class (2.22 KB)
+│   │   │   │   │   │   │   │   ├── WoundGroupDetailActivity.class (53.50 KB)
+│   ├── build.gradle.kts (2.73 KB)
+│   ├── proguard-rules.pro (750.00 B)
+│   ├── src/
+│   │   ├── androidTest/
+│   │   │   ├── java/
+│   │   │   │   ├── com/
+│   │   │   │   │   ├── example/
+│   │   │   │   │   │   ├── topics_diabetes/
+│   │   │   │   │   │   │   ├── ExampleInstrumentedTest.kt (681.00 B)
+│   │   ├── main/
+│   │   │   ├── AndroidManifest.xml (2.77 KB)
+│   │   │   ├── assets/
+│   │   │   │   ├── Epithelization_045.tflite (7.93 MB)
+│   │   │   │   ├── GT_model_170.tflite (8.00 MB)
+│   │   │   │   ├── Granulation_Tissue.tflite (7.93 MB)
+│   │   │   │   ├── Necrotic_Tissue.tflite (7.93 MB)
+│   │   │   │   ├── Slough.tflite (7.93 MB)
+│   │   │   │   ├── Tendon.tflite (7.93 MB)
+│   │   │   │   ├── bond.tflite (7.93 MB)
+│   │   │   │   ├── model_config.json (2.28 KB)
+│   │   │   ├── java/
+│   │   │   │   ├── com/
+│   │   │   │   │   ├── example/
+│   │   │   │   │   │   ├── topics_diabetes/
+│   │   │   │   │   │   │   ├── AnalysisActivity.kt (75.15 KB)
+│   │   │   │   │   │   │   ├── BaseActivity.kt (397.00 B)
+│   │   │   │   │   │   │   ├── CameraActivity.kt (31.84 KB)
+│   │   │   │   │   │   │   ├── EnhancedGreenCircleAnalyzer.kt (27.71 KB)
+│   │   │   │   │   │   │   ├── GreenCircleCalibration.kt (12.10 KB)
+│   │   │   │   │   │   │   ├── GreenCircleDataClasses.kt (1.10 KB)
+│   │   │   │   │   │   │   ├── HistoryActivity.kt (8.06 KB)
+│   │   │   │   │   │   │   ├── HistoryAnalysisActivity.kt (32.40 KB)
+│   │   │   │   │   │   │   ├── Home.kt (3.79 KB)
+│   │   │   │   │   │   │   ├── ImageAdapter.kt (5.66 KB)
+│   │   │   │   │   │   │   ├── LanguageHelper.kt (1.69 KB)
+│   │   │   │   │   │   │   ├── ModelManager.kt (5.79 KB)
+│   │   │   │   │   │   │   ├── MultiModelHelper.kt (33.47 KB)
+│   │   │   │   │   │   │   ├── Welcome.kt (9.95 KB)
+│   │   │   │   │   │   │   ├── WoundGroupDetailActivity.kt (43.99 KB)
+│   │   │   ├── res/
+│   │   │   │   ├── drawable/
+│   │   │   │   │   ├── button_delete.xml (230.00 B)
+│   │   │   │   │   ├── button_gallery.xml (230.00 B)
+│   │   │   │   │   ├── button_normal.xml (248.00 B)
+│   │   │   │   │   ├── button_rounded.xml (224.00 B)
+│   │   │   │   │   ├── comparison_image_border.xml (272.00 B)
+│   │   │   │   │   ├── comparison_image_border_current.xml (272.00 B)
+│   │   │   │   │   ├── detection_status_button_background.xml (751.00 B)
+│   │   │   │   │   ├── detection_status_button_background_info.xml (284.00 B)
+│   │   │   │   │   ├── detection_status_button_background_warning.xml (284.00 B)
+│   │   │   │   │   ├── ic_analysis_history.png (52.19 KB)
+│   │   │   │   │   ├── ic_camera.png (39.90 KB)
+│   │   │   │   │   ├── ic_launcher_source.jpg (73.15 KB)
+│   │   │   │   │   ├── ic_photo_history.png (21.14 KB)
+│   │   │   │   │   ├── image_placeholder.xml (186.00 B)
+│   │   │   │   │   ├── welcome_logo.jpg (79.93 KB)
+│   │   │   │   ├── layout/
+│   │   │   │   │   ├── activity_analysis.xml (7.95 KB)
+│   │   │   │   │   ├── activity_camera.xml (4.40 KB)
+│   │   │   │   │   ├── activity_history.xml (3.15 KB)
+│   │   │   │   │   ├── activity_history_analysis.xml (3.31 KB)
+│   │   │   │   │   ├── activity_home.xml (11.48 KB)
+│   │   │   │   │   ├── activity_welcome.xml (4.25 KB)
+│   │   │   │   │   ├── activity_wound_group_detail.xml (6.28 KB)
+│   │   │   │   │   ├── dialog_add_wound_group.xml (1.43 KB)
+│   │   │   │   │   ├── dialog_analysis_detail.xml (1.66 KB)
+│   │   │   │   │   ├── dialog_comparison.xml (4.68 KB)
+│   │   │   │   │   ├── dialog_comparison_result.xml (9.72 KB)
+│   │   │   │   │   ├── dialog_forgot_password.xml (1.06 KB)
+│   │   │   │   │   ├── dialog_login.xml (1.97 KB)
+│   │   │   │   │   ├── dialog_register.xml (2.71 KB)
+│   │   │   │   │   ├── dialog_wound_size_chart.xml (1.71 KB)
+│   │   │   │   │   ├── grid_item_image.xml (523.00 B)
+│   │   │   │   │   ├── item_analysis_group.xml (5.08 KB)
+│   │   │   │   │   ├── item_analysis_record.xml (3.32 KB)
+│   │   │   │   ├── values/
+│   │   │   │   │   ├── colors.xml (481.00 B)
+│   │   │   │   │   ├── strings.xml (21.19 KB)
+│   │   │   │   │   ├── themes.xml (414.00 B)
+│   │   │   │   ├── values-en/
+│   │   │   │   │   ├── strings.xml (21.49 KB)
+│   │   │   │   ├── values-night/
+│   │   │   │   │   ├── themes.xml (334.00 B)
+│   │   │   │   ├── xml/
+│   │   │   │   │   ├── backup_rules.xml (478.00 B)
+│   │   │   │   │   ├── data_extraction_rules.xml (551.00 B)
+│   │   │   │   │   ├── file_paths.xml (266.00 B)
+│   │   ├── test/
+│   │   │   ├── java/
+│   │   │   │   ├── com/
+│   │   │   │   │   ├── example/
+│   │   │   │   │   │   ├── topics_diabetes/
+│   │   │   │   │   │   │   ├── ExampleUnitTest.kt (351.00 B)
+├── build.gradle.kts (218.00 B)
+├── file_list.txt (111.26 KB)
+├── gradle/
+│   ├── libs.versions.toml (2.14 KB)
+│   ├── wrapper/
+│   │   ├── gradle-wrapper.jar (57.82 KB)
+│   │   ├── gradle-wrapper.properties (245.00 B)
+├── gradle.properties (1.31 KB)
+├── gradlew (5.63 KB)
+├── gradlew.bat (2.70 KB)
+├── list_files.py (3.69 KB)
+├── local.properties (368.00 B)
+├── settings.gradle.kts (591.00 B)
+
+============================================================
+掃描完成
